@@ -2,16 +2,9 @@
   {
     "objectID": "risk-validation.html",
     "href": "risk-validation.html",
-    "title": "Risk & Validation Projects",
+    "title": "Risk & Validation",
     "section": "",
-    "text": "Each project in this portfolio is structured as a unified 3-act validation paper fusing First-Line Quantitative Modeling (mathematical loss estimation, parameter calibration, stress testing) with Second-Line Model Risk Management (independent challenger benchmarking, boundary invariants, and SR 11-7 / OSFI E-23 governance synthesis). Every paper pairs directly with an audited code repository or interactive application.\n\n\nValidation Reports & Technical Papers\n\n\n\n\n\nBlock 1: Data Lineage & Distributional Failure Audit\n\n\nEnforcing programmatic boundary invariants for heavy-tailed credit loss governance\n\n\n\nCredit Risk\n\nMRM / SR 11-7\n\nTail Risk\n\nBlock 1\n\n\n\nCalibrating parametric heavy-tailed loss distributions (Pareto, Weibull) for 99.9% Value-at-Risk (VaR) and auditing pipeline boundary invariants with pytest against Gaussian tail collapse.\n\n\n\n\n\nOct 15, 2026\n\n2 min\n\n\n\n\nNo matching items\n\n\n\n\n6-Block UBC MDS Composite Roadmap\n\n\n\nBlock\nProject Title & Core Anchor\nTechnical Stack & Coursework\nDirect Project Links\n\n\n\n\nBlock 1\nData Lineage & Distributional Failure AuditEnforcing programmatic boundary invariants for heavy-tailed credit loss governance.\nPython, pytest, SciPy (Pareto/Weibull), VaR 99.9%(DSCI 511, 521, 523, 551)\n📄 Paper / Post · 💻 GitHub Repo\n\n\nBlock 2\nChallenger Framework & Statistical InferenceDeploying regularized challenger benchmarks for black-box credit model governance.\nLightGBM/XGBoost, Isotonic Calibration, Bootstrap CIs(DSCI 512, 531, 552, 571)\nIn Progress (Block 2) · 💻 GitHub Repo\n\n\nBlock 3\nEconometric Stress Loss & Collinearity DefenseRunning Gauss-Markov diagnostic suites for macroeconomic stress-loss scenario governance.\nFRED API, CCAR/DFAST Stress Vectors, OLS / Ridge / Lasso(DSCI 513, 522, 561, 573)\nPlanned (Block 3) · 💻 GitHub Repo\n\n\nBlock 4\nLifetime Survival Loss & Fair-Lending PackagingPackaging right-censored survival models for IFRS 9 lifetime loss and fair-lending compliance.\nCox PH, Weibull Survival, CFPB 80% Rule, mrm_validator Pkg(DSCI 524, 541, 562, 572)\nPlanned (Block 4) · 💻 GitHub Repo\n\n\nBlock 5\nCloud Simulation, Time Series & Low-Default PriorsScaling distributed Monte Carlo engines for low-default portfolio stress-testing governance.\nDistributed Monte Carlo, Bayesian Priors, Johansen / Chow Tests(DSCI 525, 553, 563, 574)\nPlanned (Block 5) · 💻 GitHub Repo\n\n\nBlock 6\nCausal Policy Evaluation & Executive Boardroom PortalEngineering counterfactual causal graphs and contract NLP for underwriting policy intervention audits.\nCausal DAGs, SEC 10-K Transformer NLP, Dash/Shiny MRM Portal(DSCI 532, 542, 554, 575)\nPlanned (Block 6) · 🌐 Live App / Repo"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Chloe Surbeck",
-    "section": "",
-    "text": "micro biography\nChloe (she/her) is a data scientist, quantitative analyst, and long-time visual artist originally from Philadelphia and currently based in Vancouver. She believes the most impactful solutions arise when you combine rigorous analytics, thoughtful design, and genuine human connection—and she builds both her technical work and creative practice around this principle.\n\n\n\n\n\nProfessional Snapshot\n\nAcademic Background: Master of Data Science (MDS), University of British Columbia (Vancouver, BC); B.B.A. in Economics, Temple University (Philadelphia, PA).\nWork Background: Quantitative, operations, and portfolio analytics roles at Janney Montgomery Scott and Kenvue.\nTechnical Focus: Credit & market risk modeling (1st Line), independent model validation & governance (2nd Line, SR 11-7 / SR 26-2 / OSFI E-23), Python, R, SQL, and statistical inference.\n\n\n\nExplore unified 3-act model validation reports (Quant Build, MRM Audit, Governance Synthesis), audited GitHub repositories, and interactive risk projects across the UBC MDS curriculum.\nRisk & Validation\n\n\n\n\nArtistic Background\n\nDrawing History: Drawing and making visual art since childhood—developing a studio practice alongside quantitative work as a way to slow down, observe, and tell stories.\nMediums: Pencil and ink sketches, mixed-media collage, digital illustration, and rough frame-by-frame animation.\nProject Focuses: Character studies, tactile analog-meets-digital textures, everyday vignettes, and expressive visual storytelling.\n\n\n\n\nCheck out my multi-medium visual arts portfolio—sketches, collage, digital illustration, and rough animation works by Phuong Lan Tanaka (2020–2025).\nArtistic Projects"
+    "text": "Projects and model validation reports are currently in development — check back soon."
   },
   {
     "objectID": "artistic-projects.html",
@@ -21,38 +14,10 @@
     "text": "Girl on the Beach (Sketch), 2025\n\n\n\n\n\nMP3 vs CD (Collage and Illustration), 2024\n\n\n\n\n\nFilia (Photo and Illustration), 2023\n\n\n\n\n\nDylan Keyboard (Animation and Collage), 2022\n\n\n\n \n\nWolf Tulpa Woman (Sketch and Illustration), 2021\n\n\n\n\n\n\n\n\nTangarine (Rough Animation), 2020"
   },
   {
-    "objectID": "posts/block-1-data-lineage-tail-risk/index.html",
-    "href": "posts/block-1-data-lineage-tail-risk/index.html",
-    "title": "Block 1: Data Lineage & Distributional Failure Audit",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Chloe Surbeck",
     "section": "",
-    "text": "💻 GitHub Repository 📊 Dataset: Freddie Mac / LendingClub 🏛️ Regulatory Standard: SR 11-7 & Basel III"
-  },
-  {
-    "objectID": "posts/block-1-data-lineage-tail-risk/index.html#executive-stakes-why-gaussian-assumptions-fail-in-credit-tail-risk",
-    "href": "posts/block-1-data-lineage-tail-risk/index.html#executive-stakes-why-gaussian-assumptions-fail-in-credit-tail-risk",
-    "title": "Block 1: Data Lineage & Distributional Failure Audit",
-    "section": "Executive Stakes: Why Gaussian Assumptions Fail in Credit Tail Risk",
-    "text": "Executive Stakes: Why Gaussian Assumptions Fail in Credit Tail Risk\nUnder Basel III/IV internal ratings-based (IRB) capital standards and Federal Reserve SR 11-7 model risk guidelines, capital adequacy hinges on accurately estimating unexpected losses at the 99.9th percentile (\\(\\text{VaR}_{99.9\\%}\\)). When upstream ETL pipelines silently coerce extreme loss observations or when First-Line models rely on thin-tailed Gaussian approximations, regulatory capital is systematically understated during macroeconomic stress regimes.\nThis validation dossier integrates knowledge from UBC MDS Block 1 (DSCI 511, 521, 523, 551) into a unified 3-act quantitative risk and validation study."
-  },
-  {
-    "objectID": "posts/block-1-data-lineage-tail-risk/index.html#act-1-the-quant-build-first-line",
-    "href": "posts/block-1-data-lineage-tail-risk/index.html#act-1-the-quant-build-first-line",
-    "title": "Block 1: Data Lineage & Distributional Failure Audit",
-    "section": "Act 1: The Quant Build (First Line)",
-    "text": "Act 1: The Quant Build (First Line)\n\n1.1 Mathematical Formulation & Parametric Loss Calibration\nWe model portfolio loss severity \\(L\\) across heavy-tailed parametric families—specifically the Generalized Pareto Distribution (GPD) and Weibull distributions—contrasted against a baseline Gaussian fit:\n\\[\nf_{\\text{Pareto}}(x; \\alpha, x_m) = \\frac{\\alpha \\, x_m^\\alpha}{x^{\\alpha+1}}, \\quad x \\ge x_m\n\\]\n\\[\n\\text{VaR}_{\\alpha}(L) = \\inf \\{ l \\in \\mathbb{R} : P(L &gt; l) \\le 1 - \\alpha \\}, \\quad \\alpha = 0.999\n\\]\n\n\n1.2 Baseline Tail Loss Estimation\n\nEmpirical vs. Parametric Fit: Calibration of maximum likelihood estimators (MLE) across historical loan charge-off severities.\nCapital Requirement Delta: Quantifying the capital shortfall between normal/log-normal assumptions and heavy-tailed Pareto tail estimates at \\(\\alpha = 0.999\\)."
-  },
-  {
-    "objectID": "posts/block-1-data-lineage-tail-risk/index.html#act-2-the-mrm-audit-second-line",
-    "href": "posts/block-1-data-lineage-tail-risk/index.html#act-2-the-mrm-audit-second-line",
-    "title": "Block 1: Data Lineage & Distributional Failure Audit",
-    "section": "Act 2: The MRM Audit (Second Line)",
-    "text": "Act 2: The MRM Audit (Second Line)\n\n2.1 Programmatic Data Lineage & Boundary Invariants (pytest)\nIndependent validation begins prior to parameter estimation by auditing data ingestion integrity: - Schema & Domain Assertions: Automated pytest suite verifying strict non-negativity of Exposure at Default (\\(\\text{EAD} \\ge 0\\)), bounded Loss Given Default (\\(\\text{LGD} \\in [0, 1]\\)), and zero silent NaN coercion during multi-table joins. - Outlier Censorship Audit: Detecting whether winsorization or truncation thresholds in first-line preprocessing artificially suppress tail variance.\n\n\n2.2 Distributional Failure Stress Test\n\nBenchmarking model breakdown under synthetic tail contamination and extreme macro loss clustering."
-  },
-  {
-    "objectID": "posts/block-1-data-lineage-tail-risk/index.html#act-3-the-governance-synthesis",
-    "href": "posts/block-1-data-lineage-tail-risk/index.html#act-3-the-governance-synthesis",
-    "title": "Block 1: Data Lineage & Distributional Failure Audit",
-    "section": "Act 3: The Governance Synthesis",
-    "text": "Act 3: The Governance Synthesis\n\n3.1 Trade-off Decisions & Operational Limits\n\nModel Selection Rationale: Why a transparent two-parameter heavy-tailed specification with hard ingestion assertions is favored over an unconstrained multi-parameter density estimator prone to tail overfitting.\n\n\n\n3.2 Concrete Monitoring Mandates & MRAs\n\nPopulation Stability Index (PSI): Trigger mandatory model recalibration if \\(\\text{PSI} &gt; 0.20\\) across quarterly origination cohorts.\nKolmogorov-Smirnov (KS) Tail Test: Flag a Matter Requiring Attention (MRA) if upper-decile empirical loss exceedance breaches the 99% confidence envelope across two consecutive quarters."
+    "text": "micro biography\nChloe (she/her) is a data scientist, quantitative analyst, and long-time visual artist originally from Philadelphia and currently based in Vancouver. She believes the most impactful solutions arise when you combine rigorous analytics, thoughtful design, and genuine human connection—and she builds both her technical work and creative practice around this principle.\n\n\n\n\n\nProfessional Snapshot\n\nAcademic Background: Master of Data Science (MDS), University of British Columbia (Vancouver, BC); B.B.A. in Economics, Temple University (Philadelphia, PA).\nWork Background: Quantitative, operations, and portfolio analytics roles at Janney Montgomery Scott and Kenvue.\nTechnical Focus: Credit & market risk modeling (1st Line), independent model validation & governance (2nd Line, SR 11-7 / SR 26-2 / OSFI E-23), Python, R, SQL, and statistical inference.\n\n\n\nExplore unified 3-act model validation reports (Quant Build, MRM Audit, Governance Synthesis), audited GitHub repositories, and interactive risk projects across the UBC MDS curriculum.\nRisk & Validation\n\n\n\n\nArtistic Background\n\nDrawing History: Drawing and making visual art since childhood—developing a studio practice alongside quantitative work as a way to slow down, observe, and tell stories.\nMediums: Pencil and ink sketches, mixed-media collage, digital illustration, and rough frame-by-frame animation.\nProject Focuses: Character studies, tactile analog-meets-digital textures, everyday vignettes, and expressive visual storytelling.\n\n\n\nCheck out my multi-medium visual arts portfolio—sketches, collage, digital illustration, and rough animation works by Phuong Lan Tanaka (2020–2025).\nArtistic Projects"
   }
 ]

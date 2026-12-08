@@ -58,8 +58,6 @@ Explore unified 3-act model validation reports (Quant Build, MRM Audit, Governan
 :::
 
 ::: {.split-panel-footer}
-![](images/art/girl_on_the_beach_2025.jpg){.art-preview-thumb alt="Girl on the Beach (Sketch), 2025"}
-
 Check out my multi-medium visual arts portfolio—sketches, collage, digital illustration, and rough animation works by **Phuong Lan Tanaka** (2020–2025).
 
 [Artistic Projects](artistic-projects.qmd){.home-cta-btn}
