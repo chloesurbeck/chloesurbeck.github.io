@@ -12,7 +12,7 @@ This repository hosts the unified personal, quantitative risk / data science, an
 
 1. **Home (`index.qmd`)**: Combined landing and biography page featuring pronouns (`she/her`), micro-biography, academic & industry snapshot (UBC MDS, Temple University Economics), photos, and social/contact links.
 2. **Risk & Validation (`risk-validation.qmd`)**: UBC MDS 6-Block composite portfolio featuring unified 3-act validation papers (Quant Build, MRM Audit, Governance Synthesis) paired with links to GitHub repositories and interactive risk applications.
-3. **Arts & Draft (`arts-and-drafts.qmd`)**: Visual arts, collage, illustration, and rough animation portfolio (2020–2025) migrated from `phuonglantanaka.com/portfolio`.
+3. **Artistic Projects (`artistic-projects.qmd`)**: Visual arts, collage, illustration, and rough animation portfolio (2020–2025) migrated from `phuonglantanaka.com/portfolio`.
 4. **Metric Monday *(Reserved / Not Yet Active)***: Commented out in `_quarto.yml` for future ongoing tracking & media essays.
 
 ---

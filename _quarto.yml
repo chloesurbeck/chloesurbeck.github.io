@@ -7,30 +7,18 @@ project:
 website:
   title: "Chloe Surbeck"
   favicon: images/favicon.jpg
+  search: true
   navbar:
     left:
       - href: index.qmd
         text: Home
       - href: risk-validation.qmd
         text: Risk & Validation
-      - href: arts-and-drafts.qmd
-        text: Arts & Draft
+      - href: artistic-projects.qmd
+        text: Artistic Projects
       # Reserved for future launch (DO NOT ADD YET):
       # - href: metric-monday.qmd
       #   text: Metric Monday
-    right:
-      - icon: github
-        href: https://github.com/chloesurbeck
-        aria-label: GitHub
-      - icon: linkedin
-        href: https://www.linkedin.com/in/chloesurbeck/
-        aria-label: LinkedIn
-      - icon: instagram
-        href: https://www.instagram.com/phuonglantanaka/
-        aria-label: Instagram
-      - icon: envelope
-        href: mailto:phuonglantanaka@gmail.com
-        aria-label: Email
   page-footer:
     left: "© 2026 Chloe Surbeck (Phuong Lan Tanaka). All Rights Reserved."
     right:
@@ -38,8 +26,6 @@ website:
         href: https://github.com/chloesurbeck
       - icon: linkedin
         href: https://www.linkedin.com/in/chloesurbeck/
-      - icon: instagram
-        href: https://www.instagram.com/phuonglantanaka/
       - icon: youtube
         href: https://www.youtube.com/@phuonglantanaka
 

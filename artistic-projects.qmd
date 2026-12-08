@@ -1,5 +1,5 @@
 ---
-title: "Arts & Draft"
+title: "Artistic Projects"
 subtitle: "Phuong Lan Tanaka · Visual Art, Collage & Animation Portfolio"
 page-layout: full
 toc: false

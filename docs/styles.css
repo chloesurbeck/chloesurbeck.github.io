@@ -1,33 +1,444 @@
-/* Global Typography & Layout Polish */
-.tagline-banner {
-  font-size: 1.15rem;
-  color: #4a5568;
+/* ==========================================================================
+   Custom 5-Color Editorial Palette (Pixel-Sampled)
+   Primary (60%):   #571B53 Deep Plum
+   Secondary (30%): #AFA1C1 Muted Lavender
+   Accent (10%):    #CAF88A Chartreuse Lime
+   Light Neutral:   #F0ECE4 Warm Cream
+   Dark Neutral:    #1F2114 Deep Olive-Charcoal
+   ========================================================================== */
+
+:root {
+  --plum: #571B53;
+  --plum-dark: #431440;
+  --lavender: #AFA1C1;
+  --lavender-soft: #DFDAE6;
+  --lime: #CAF88A;
+  --cream: #F0ECE4;
+  --ink: #1F2114;
+
+  /* Bootstrap / Quarto Semantic Overrides */
+  --bs-body-bg: var(--cream);
+  --bs-body-color: var(--ink);
+  --bs-primary: var(--plum);
+  --bs-secondary: var(--lavender);
+  --bs-link-color: var(--plum);
+  --bs-link-hover-color: var(--plum-dark);
+  --bs-border-color: var(--lavender);
+}
+
+html,
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   Navbar & Footer
+   ========================================================================== */
+
+.navbar {
+  background-color: var(--plum) !important;
+  border-bottom: 2px solid rgba(175, 161, 193, 0.35);
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-title,
+.navbar .nav-link,
+.navbar .aa-DetachedSearchButton,
+.navbar .quarto-navbar-tools a,
+.navbar .navbar-toggler {
+  color: var(--cream) !important;
+}
+
+.navbar .navbar-brand:hover,
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .aa-DetachedSearchButton:hover {
+  color: var(--lime) !important;
+}
+
+.navbar .nav-link.active {
+  color: var(--lime) !important;
+  font-weight: 600;
+  box-shadow: inset 0 -2px 0 var(--lime);
+}
+
+.navbar .aa-SubmitIcon,
+.navbar .bi-search {
+  color: var(--cream) !important;
+  fill: var(--cream) !important;
+}
+
+.navbar .aa-DetachedSearchButton:hover .aa-SubmitIcon {
+  color: var(--lime) !important;
+  fill: var(--lime) !important;
+}
+
+.navbar .navbar-toggler {
+  border-color: rgba(240, 236, 228, 0.45) !important;
+}
+
+.navbar .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+.nav-footer {
+  background-color: var(--ink) !important;
+  color: var(--cream) !important;
+  border-top: 2px solid var(--lavender);
+}
+
+.nav-footer a,
+.nav-footer .nav-link {
+  color: var(--cream) !important;
+}
+
+.nav-footer a:hover,
+.nav-footer .nav-link:hover {
+  color: var(--lime) !important;
+}
+
+/* ==========================================================================
+   Homepage Full-Bleed Color-Split Layout (Warm Cream Left / Deep Plum Right)
+   ========================================================================== */
+
+body.home-split #quarto-content {
+  padding: 0 !important;
+  margin: 0 !important;
+  max-width: none !important;
+  width: 100% !important;
+  display: block !important;
+}
+
+body.home-split main.content {
+  max-width: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.home-split .quarto-about-trestles {
+  display: grid !important;
+  grid-template-columns: minmax(340px, 42%) 1fr;
+  min-height: calc(100vh - 60px);
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 0 !important;
+  background-color: var(--cream);
+}
+
+/* Left Panel: Warm Cream (#F0ECE4), sticky on desktop scroll */
+body.home-split .quarto-about-trestles .about-entity {
+  background-color: var(--cream);
+  color: var(--ink);
+  width: 100% !important;
+  max-width: none !important;
+  flex: none !important;
+  margin: 0 !important;
+  padding: 3.5rem 2.25rem 3rem 2.25rem !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  position: sticky;
+  top: 56px;
+  align-self: start;
+}
+
+body.home-split .quarto-about-trestles .about-entity .about-image {
+  mix-blend-mode: multiply;
+  margin-bottom: 1.25rem;
+}
+
+body.home-split .quarto-about-trestles .about-entity .title,
+body.home-split .quarto-about-trestles .about-entity h1 {
+  color: var(--ink) !important;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+}
+
+body.home-split .quarto-about-trestles .about-entity .subtitle {
+  color: var(--plum) !important;
+  font-weight: 600;
+  letter-spacing: 0.04em;
   margin-bottom: 1.5rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid #e2e8f0;
+}
+
+body.home-split .quarto-about-trestles .about-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 0.5rem;
+}
+
+body.home-split .quarto-about-trestles .about-link {
+  color: var(--plum) !important;
+  border: 1.5px solid var(--plum) !important;
+  background-color: transparent !important;
+  border-radius: 6px;
+  padding: 0.4rem 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+body.home-split .quarto-about-trestles .about-link:hover,
+body.home-split .quarto-about-trestles .about-link:focus-visible {
+  background-color: var(--plum) !important;
+  color: var(--lime) !important;
+  transform: translateY(-1px);
+}
+
+/* Right Panel: Deep Plum (#571B53) */
+body.home-split .quarto-about-trestles .about-contents {
+  background-color: var(--plum);
+  color: var(--cream);
+  width: 100% !important;
+  max-width: none !important;
+  flex: none !important;
+  margin: 0 !important;
+  padding: 3.5rem clamp(2rem, 5vw, 4.5rem) 4rem clamp(2rem, 5vw, 4.5rem) !important;
+  border-left: none !important;
+}
+
+body.home-split .about-contents h1,
+body.home-split .about-contents h2,
+body.home-split .about-contents h3,
+body.home-split .about-contents h4 {
+  color: var(--cream);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+body.home-split .about-contents h3 {
+  text-transform: uppercase;
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
+  color: var(--lime);
+  margin-top: 1.5rem;
+}
+
+body.home-split .about-contents p,
+body.home-split .about-contents li {
+  color: var(--cream);
+  line-height: 1.65;
+}
+
+body.home-split .about-contents strong {
+  color: #ffffff;
+}
+
+body.home-split .about-contents hr {
+  border-color: rgba(175, 161, 193, 0.35);
+  opacity: 1;
+  margin: 2rem 0;
+}
+
+body.home-split .about-contents .tagline-banner {
+  font-size: 1.15rem;
+  color: var(--lavender-soft);
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgba(175, 161, 193, 0.4);
+}
+
+/* Prominent Split-Layout CTA Buttons */
+.home-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.home-cta-btn {
+  display: inline-block;
+  padding: 0.65rem 1.45rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  text-decoration: none !important;
+  transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.home-cta-primary {
+  background-color: var(--lime);
+  color: var(--ink) !important;
+  border: 2px solid var(--lime);
+}
+
+.home-cta-primary:hover,
+.home-cta-primary:focus-visible {
+  background-color: var(--cream);
+  border-color: var(--cream);
+  color: var(--ink) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(31, 33, 20, 0.25);
+}
+
+.home-cta-secondary {
+  background-color: var(--ink);
+  color: var(--cream) !important;
+  border: 2px solid var(--lavender);
+}
+
+.home-cta-secondary:hover,
+.home-cta-secondary:focus-visible {
+  background-color: var(--lavender);
+  border-color: var(--lavender);
+  color: var(--ink) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(31, 33, 20, 0.25);
+}
+
+/* Cards inside Dark Plum Right Panel */
+body.home-split .nav-card {
+  padding: 1.35rem 1.5rem;
+  border: 1px solid rgba(175, 161, 193, 0.45);
+  border-radius: 10px;
+  background-color: rgba(31, 33, 20, 0.28);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+body.home-split .nav-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--lime);
+  box-shadow: 0 8px 20px rgba(31, 33, 20, 0.28);
+}
+
+body.home-split .nav-card h4 {
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+
+body.home-split .nav-card h4 a {
+  color: var(--lime) !important;
+  text-decoration: none;
+}
+
+body.home-split .nav-card h4 a:hover {
+  text-decoration: underline;
+}
+
+body.home-split .about-contents figcaption,
+body.home-split .about-contents .figure-caption {
+  color: var(--lavender-soft) !important;
+  text-align: center;
+  margin-top: 0.55rem;
+  font-size: 0.9rem;
+}
+
+body.home-split .rounded-photo {
+  border-radius: 12px;
+  border: 2px solid rgba(175, 161, 193, 0.5);
+  box-shadow: 0 8px 22px rgba(31, 33, 20, 0.35);
+  display: block;
+  margin: 0 auto;
+}
+
+/* Responsive Stack on Mobile / Tablet */
+@media (max-width: 991.98px) {
+  body.home-split .quarto-about-trestles {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  body.home-split .quarto-about-trestles .about-entity {
+    position: static;
+    top: auto;
+    padding: 2.5rem 1.5rem 2rem 1.5rem !important;
+  }
+
+  body.home-split .quarto-about-trestles .about-contents {
+    padding: 2.5rem 1.5rem 3rem 1.5rem !important;
+  }
+}
+
+/* ==========================================================================
+   Sub-Pages (Risk & Validation, Artistic Projects, Technical Posts)
+   ========================================================================== */
+
+body:not(.home-split) h1,
+body:not(.home-split) h2,
+body:not(.home-split) h3,
+body:not(.home-split) h4 {
+  color: var(--plum);
+}
+
+body:not(.home-split) .title {
+  color: var(--plum);
+  font-weight: 800;
+}
+
+body:not(.home-split) .subtitle {
+  color: var(--ink);
+  opacity: 0.8;
+}
+
+body:not(.home-split) a {
+  color: var(--plum);
+}
+
+body:not(.home-split) a:hover {
+  color: var(--plum-dark);
+  text-decoration-color: var(--lime);
+}
+
+body:not(.home-split) table thead th {
+  background-color: var(--plum);
+  color: var(--cream);
+  border-color: var(--lavender);
+}
+
+body:not(.home-split) table tbody tr {
+  border-color: rgba(175, 161, 193, 0.45);
+}
+
+body:not(.home-split) .quarto-listing-category .category.active {
+  color: var(--plum);
+  font-weight: 700;
+}
+
+body:not(.home-split) .sidebar nav[role="doc-toc"] ul > li > a.active,
+body:not(.home-split) .sidebar nav[role="doc-toc"] ul > li > ul > li > a.active {
+  color: var(--plum) !important;
+  border-left-color: var(--plum) !important;
+  font-weight: 700;
+}
+
+body:not(.home-split) .sidebar nav[role="doc-toc"] ul > li > a:hover {
+  color: var(--plum-dark) !important;
 }
 
 .rounded-photo {
   border-radius: 12px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 14px rgba(31, 33, 20, 0.12);
   display: block;
   margin: 0 auto;
 }
 
 .nav-card {
   padding: 1.25rem 1.5rem;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--lavender);
   border-radius: 10px;
-  background-color: #fafafa;
+  background-color: #ffffff;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .nav-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 6px 16px rgba(87, 27, 83, 0.1);
 }
 
-/* Arts & Draft Portfolio Gallery (matching phuonglantanaka.com/portfolio) */
+/* ==========================================================================
+   Artistic Projects Gallery
+   ========================================================================== */
+
 .art-gallery {
   max-width: 960px;
   margin: 0 auto;
@@ -46,13 +457,15 @@
   height: auto;
   display: block;
   margin: 0 auto 0.75rem auto;
-  border-radius: 4px;
+  border-radius: 6px;
+  border: 1px solid rgba(175, 161, 193, 0.45);
+  box-shadow: 0 6px 18px rgba(31, 33, 20, 0.08);
 }
 
 .art-caption {
   text-align: center;
   font-size: 1rem;
-  color: #2d3748;
+  color: var(--ink);
   margin-top: 0.5rem;
   margin-bottom: 1.5rem;
 }
@@ -68,7 +481,7 @@
 .art-video-wrapper iframe {
   width: 100%;
   height: 100%;
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
 /* Project Links Bar in Validation Reports */
