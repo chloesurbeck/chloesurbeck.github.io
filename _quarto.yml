@@ -5,7 +5,7 @@ project:
     - CNAME
 
 website:
-  title: "Chloe Surbeck"
+  title: "PHUONG LAN TANAKA"
   favicon: images/favicon.jpg
   search: true
   navbar:
@@ -21,13 +21,6 @@ website:
       #   text: Metric Monday
   page-footer:
     left: "© 2026 Chloe Surbeck (Phuong Lan Tanaka). All Rights Reserved."
-    right:
-      - icon: github
-        href: https://github.com/chloesurbeck
-      - icon: linkedin
-        href: https://www.linkedin.com/in/chloesurbeck/
-      - icon: youtube
-        href: https://www.youtube.com/@phuonglantanaka
 
 format:
   html:

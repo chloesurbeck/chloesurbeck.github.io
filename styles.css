@@ -37,8 +37,8 @@ body {
    ========================================================================== */
 
 .navbar {
-  background-color: var(--plum) !important;
-  border-bottom: 2px solid rgba(175, 161, 193, 0.35);
+  background-color: var(--lavender) !important;
+  border-bottom: 2px solid rgba(87, 27, 83, 0.25);
 }
 
 .navbar .navbar-brand,
@@ -47,45 +47,56 @@ body {
 .navbar .aa-DetachedSearchButton,
 .navbar .quarto-navbar-tools a,
 .navbar .navbar-toggler {
-  color: var(--cream) !important;
+  color: var(--ink) !important;
+  font-weight: 700 !important;
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-title {
+  letter-spacing: 0.04em;
 }
 
 .navbar .navbar-brand:hover,
 .navbar .nav-link:hover,
 .navbar .nav-link:focus,
 .navbar .aa-DetachedSearchButton:hover {
-  color: var(--lime) !important;
+  color: var(--plum) !important;
 }
 
 .navbar .nav-link.active {
-  color: var(--lime) !important;
-  font-weight: 600;
-  box-shadow: inset 0 -2px 0 var(--lime);
+  color: var(--plum) !important;
+  font-weight: 700 !important;
+  box-shadow: inset 0 -3px 0 var(--plum);
 }
 
 .navbar .aa-SubmitIcon,
 .navbar .bi-search {
-  color: var(--cream) !important;
-  fill: var(--cream) !important;
+  color: var(--ink) !important;
+  fill: var(--ink) !important;
 }
 
 .navbar .aa-DetachedSearchButton:hover .aa-SubmitIcon {
-  color: var(--lime) !important;
-  fill: var(--lime) !important;
+  color: var(--plum) !important;
+  fill: var(--plum) !important;
 }
 
 .navbar .navbar-toggler {
-  border-color: rgba(240, 236, 228, 0.45) !important;
+  border-color: rgba(31, 33, 20, 0.45) !important;
 }
 
 .navbar .navbar-toggler-icon {
-  filter: brightness(0) invert(1);
+  filter: none;
 }
 
 .nav-footer {
   background-color: var(--ink) !important;
   color: var(--cream) !important;
   border-top: 2px solid var(--lavender);
+}
+
+.nav-footer .nav-footer-center,
+.nav-footer .nav-footer-right {
+  display: none !important;
 }
 
 .nav-footer a,
@@ -246,54 +257,106 @@ body.home-split .about-contents .tagline-banner {
   border-bottom: 1px solid rgba(175, 161, 193, 0.4);
 }
 
-/* Prominent Split-Layout CTA Buttons */
-.home-cta-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.85rem;
-  margin-top: 1.5rem;
-  margin-bottom: 0.5rem;
+/* Centered 50/50 Dual-Column Split (Professional Snapshot | Artistic Background) */
+.dual-split-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+  align-items: stretch;
 }
 
+.split-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.65rem 1.5rem;
+  border-radius: 10px;
+  background-color: rgba(31, 33, 20, 0.24);
+  border: 1px solid rgba(175, 161, 193, 0.42);
+}
+
+.split-panel-body h3 {
+  margin-top: 0 !important;
+  margin-bottom: 1rem;
+  font-size: 1.2rem !important;
+}
+
+.split-panel-body ul {
+  padding-left: 1.15rem;
+  margin-bottom: 1.25rem;
+}
+
+.split-panel-body li {
+  margin-bottom: 0.65rem;
+  font-size: 0.96rem;
+}
+
+.split-panel-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(175, 161, 193, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.split-panel-footer p {
+  margin-bottom: 0;
+  font-size: 0.93rem;
+  color: var(--lavender-soft) !important;
+}
+
+.art-preview-thumb {
+  width: 100%;
+  max-height: 210px;
+  object-fit: contain;
+  background-color: var(--cream);
+  padding: 0.35rem;
+  border-radius: 6px;
+  border: 1px solid rgba(175, 161, 193, 0.45);
+  box-shadow: 0 4px 12px rgba(31, 33, 20, 0.28);
+  display: block;
+}
+
+/* Unified CTA Buttons (#CAF88A default -> #F0ECE4 on hover) */
 .home-cta-btn {
   display: inline-block;
-  padding: 0.65rem 1.45rem;
+  width: 100%;
+  text-align: center;
+  padding: 0.7rem 1.25rem;
   border-radius: 6px;
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.96rem;
   letter-spacing: 0.02em;
   text-decoration: none !important;
-  transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
-}
-
-.home-cta-primary {
   background-color: var(--lime);
   color: var(--ink) !important;
   border: 2px solid var(--lime);
+  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.home-cta-primary:hover,
-.home-cta-primary:focus-visible {
+.home-cta-btn:hover,
+.home-cta-btn:focus-visible {
   background-color: var(--cream);
   border-color: var(--cream);
   color: var(--ink) !important;
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(31, 33, 20, 0.25);
+  box-shadow: 0 6px 16px rgba(31, 33, 20, 0.28);
 }
 
-.home-cta-secondary {
-  background-color: var(--ink);
-  color: var(--cream) !important;
-  border: 2px solid var(--lavender);
+@media (max-width: 767.98px) {
+  .dual-split-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
-.home-cta-secondary:hover,
-.home-cta-secondary:focus-visible {
-  background-color: var(--lavender);
-  border-color: var(--lavender);
-  color: var(--ink) !important;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(31, 33, 20, 0.25);
+@media (max-width: 575.98px) {
+  .navbar .navbar-brand,
+  .navbar .navbar-title {
+    font-size: 0.92rem !important;
+    letter-spacing: 0.02em;
+  }
 }
 
 /* Cards inside Dark Plum Right Panel */

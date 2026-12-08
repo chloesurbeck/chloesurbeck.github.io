@@ -28,45 +28,42 @@ about:
 
 Chloe (**she/her**) is a data scientist, quantitative analyst, and long-time visual artist originally from Philadelphia and currently based in Vancouver. She believes the most impactful solutions arise when you combine rigorous analytics, thoughtful design, and genuine human connection—and she builds both her technical work and creative practice around this principle.
 
-::: {.home-cta-row}
-[Risk & Validation](risk-validation.qmd){.home-cta-btn .home-cta-primary}
-[Artistic Projects](artistic-projects.qmd){.home-cta-btn .home-cta-secondary}
-:::
-
 ---
 
-### snapshot & background
+:::: {.dual-split-grid}
 
-:::: {.columns}
+::: {.split-panel}
+::: {.split-panel-body}
+### Professional Snapshot
 
-::: {.column width="58%"}
-- **Current Program**: Master of Data Science, University of British Columbia (Vancouver, BC)
-- **Undergraduate Pedigree**: B.B.A. in Economics, Temple University (Philadelphia, PA)
-- **Industry Experience**: Quantitative & analytical roles at Janney Montgomery Scott and Kenvue
-- **Technical Focus**: Credit & market risk modeling (1st Line), independent model validation & governance (2nd Line, SR 11-7 / OSFI E-23), Python, R, SQL, and statistical inference
-- **Outside the Terminal**: Exploring Vancouver coffee spots, dancing, drawing, collage/animation, and unwinding with music and a good book
+- **Academic Background:** Master of Data Science (MDS), University of British Columbia (Vancouver, BC); B.B.A. in Economics, Temple University (Philadelphia, PA).
+- **Work Background:** Quantitative, operations, and portfolio analytics roles at Janney Montgomery Scott and Kenvue.
+- **Technical Focus:** Credit & market risk modeling (1st Line), independent model validation & governance (2nd Line, SR 11-7 / SR 26-2 / OSFI E-23), Python, R, SQL, and statistical inference.
 :::
 
-::: {.column width="42%"}
-![Philadelphia to Vancouver](images/profile.jpg){.rounded-photo width="85%"}
+::: {.split-panel-footer}
+Explore unified 3-act model validation reports (Quant Build, MRM Audit, Governance Synthesis), audited GitHub repositories, and interactive risk projects across the UBC MDS curriculum.
+
+[Risk & Validation](risk-validation.qmd){.home-cta-btn}
+:::
 :::
 
-::::
+::: {.split-panel}
+::: {.split-panel-body}
+### Artistic Background
 
----
-
-### explore this site
-
-:::: {.grid}
-
-::: {.g-col-12 .g-col-md-6 .nav-card}
-#### [Risk & Validation Projects →](risk-validation.qmd)
-Technical papers, 3-act model validation reports (Quant Build, MRM Audit, Governance Synthesis), audited GitHub repositories, and interactive risk applications developed across the UBC MDS curriculum.
+- **Drawing History:** Drawing and making visual art since childhood—developing a studio practice alongside quantitative work as a way to slow down, observe, and tell stories.
+- **Mediums:** Pencil and ink sketches, mixed-media collage, digital illustration, and rough frame-by-frame animation.
+- **Project Focuses:** Character studies, tactile analog-meets-digital textures, everyday vignettes, and expressive visual storytelling.
 :::
 
-::: {.g-col-12 .g-col-md-6 .nav-card}
-#### [Artistic Projects →](artistic-projects.qmd)
-Multi-medium visual arts portfolio—sketches, collage, digital illustration, and rough animation works by **Phuong Lan Tanaka** (2020–2025).
+::: {.split-panel-footer}
+![](images/art/girl_on_the_beach_2025.jpg){.art-preview-thumb alt="Girl on the Beach (Sketch), 2025"}
+
+Check out my multi-medium visual arts portfolio—sketches, collage, digital illustration, and rough animation works by **Phuong Lan Tanaka** (2020–2025).
+
+[Artistic Projects](artistic-projects.qmd){.home-cta-btn}
+:::
 :::
 
 ::::
