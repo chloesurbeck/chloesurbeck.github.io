@@ -1,8 +1,44 @@
 ---
-pagetitle: "Chloe Surbeck · PHUONG LAN TANAKA"
+pagetitle: "Welcome!"
+title-prefix: ""
 page-layout: full
 toc: false
 body-classes: home-about
+format:
+  html:
+    include-in-header:
+      text: |
+        <script>
+        (() => {
+          const greetings = {
+            en: "Welcome!",
+            es: "¡Bienvenidos!",
+            fr: "Bienvenue !",
+            nl: "Welkom!",
+            de: "Willkommen!",
+            pt: "Boas-vindas!",
+            it: "Benvenuti!",
+            vi: "Chào mừng!",
+            ja: "ようこそ！",
+            ko: "환영합니다!",
+            "zh-tw": "歡迎！",
+            "zh-hk": "歡迎！",
+            zh: "欢迎！",
+            ar: "أهلاً وسهلاً!",
+            hi: "स्वागत है!"
+          };
+          const prefs = navigator.languages?.length ? navigator.languages : [navigator.language || "en"];
+          for (const raw of prefs) {
+            const tag = raw.toLowerCase();
+            const base = tag.split("-")[0];
+            const match = greetings[tag] || greetings[base];
+            if (match) {
+              document.title = match;
+              break;
+            }
+          }
+        })();
+        </script>
 ---
 
 :::: {.about-hero-row}

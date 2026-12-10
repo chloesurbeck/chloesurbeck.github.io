@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Chloe Surbeck · PHUONG LAN TANAKA – PHUONG LAN TANAKA</title>
+<title>Welcome!</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -57,10 +57,41 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+(() => {
+  const greetings = {
+    en: "Welcome!",
+    es: "¡Bienvenidos!",
+    fr: "Bienvenue !",
+    nl: "Welkom!",
+    de: "Willkommen!",
+    pt: "Boas-vindas!",
+    it: "Benvenuti!",
+    vi: "Chào mừng!",
+    ja: "ようこそ！",
+    ko: "환영합니다!",
+    "zh-tw": "歡迎！",
+    "zh-hk": "歡迎！",
+    zh: "欢迎！",
+    ar: "أهلاً وسهلاً!",
+    hi: "स्वागत है!"
+  };
+  const prefs = navigator.languages?.length ? navigator.languages : [navigator.language || "en"];
+  for (const raw of prefs) {
+    const tag = raw.toLowerCase();
+    const base = tag.split("-")[0];
+    const match = greetings[tag] || greetings[base];
+    if (match) {
+      document.title = match;
+      break;
+    }
+  }
+})();
+</script>
 
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Chloe Surbeck · PHUONG LAN TANAKA">
+<meta property="og:title" content="Welcome!">
 <meta property="og:image" content="images/chloe_inside_edition.png">
 <meta property="og:site_name" content="PHUONG LAN TANAKA">
 <meta property="og:image:alt" content="Chloe Inside Edition brain-cutaway illustration">
