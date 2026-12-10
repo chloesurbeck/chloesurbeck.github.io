@@ -59,42 +59,105 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <script>
 (() => {
-  const greetings = {
-    en: "Welcome!",
-    es: "¡Bienvenidos!",
-    fr: "Bienvenue !",
-    nl: "Welkom!",
-    de: "Willkommen!",
-    pt: "Boas-vindas!",
-    it: "Benvenuti!",
-    vi: "Chào mừng!",
-    ja: "ようこそ！",
-    ko: "환영합니다!",
-    "zh-tw": "歡迎！",
-    "zh-hk": "歡迎！",
-    zh: "欢迎！",
-    ar: "أهلاً وسهلاً!",
-    hi: "स्वागत है!"
-  };
-  const applyWelcomeTitle = () => {
-    const prefs = navigator.languages?.length ? navigator.languages : [navigator.language || "en"];
-    for (const raw of prefs) {
-      const tag = raw.toLowerCase();
-      const base = tag.split("-")[0];
-      const match = greetings[tag] || greetings[base];
-      if (match) {
-        document.title = match;
-        return;
-      }
+  const titles = {
+    home: {
+      en: "Welcome!",
+      es: "¡Bienvenidos!",
+      fr: "Bienvenue !",
+      nl: "Welkom!",
+      de: "Willkommen!",
+      pt: "Boas-vindas!",
+      it: "Benvenuti!",
+      vi: "Chào mừng!",
+      ja: "ようこそ！",
+      ko: "환영합니다!",
+      "zh-tw": "歡迎！",
+      "zh-hk": "歡迎！",
+      zh: "欢迎！",
+      ar: "أهلاً وسهلاً!",
+      hi: "स्वागत है!"
+    },
+    professional: {
+      en: "Professional Projects",
+      es: "Proyectos Profesionales",
+      fr: "Projets Professionnels",
+      nl: "Professionele Projecten",
+      de: "Berufliche Projekte",
+      pt: "Projetos Profissionais",
+      it: "Progetti Professionali",
+      vi: "Dự án Chuyên môn",
+      ja: "専門プロジェクト",
+      ko: "전문 프로젝트",
+      "zh-tw": "專業專案",
+      "zh-hk": "專業項目",
+      zh: "专业项目",
+      ar: "المشاريع المهنية",
+      hi: "व्यावसायिक परियोजनाएँ"
+    },
+    artistic: {
+      en: "Artistic Projects",
+      es: "Proyectos Artísticos",
+      fr: "Projets Artistiques",
+      nl: "Artistieke Projecten",
+      de: "Künstlerische Projekte",
+      pt: "Projetos Artísticos",
+      it: "Progetti Artistici",
+      vi: "Dự án Nghệ thuật",
+      ja: "アートプロジェクト",
+      ko: "예술 프로젝트",
+      "zh-tw": "藝術專案",
+      "zh-hk": "藝術項目",
+      zh: "艺术项目",
+      ar: "المشاريع الفنية",
+      hi: "कलात्मक परियोजनाएँ"
+    },
+    cv: {
+      en: "Curriculum Vitae",
+      es: "Currículum Vitae",
+      fr: "Curriculum Vitae",
+      nl: "Curriculum Vitae",
+      de: "Lebenslauf",
+      pt: "Curriculum Vitae",
+      it: "Curriculum Vitae",
+      vi: "Sơ yếu lý lịch (CV)",
+      ja: "職務経歴書 (CV)",
+      ko: "이력서 (CV)",
+      "zh-tw": "履歷 (CV)",
+      "zh-hk": "履歷 (CV)",
+      zh: "个人简历 (CV)",
+      ar: "السيرة الذاتية",
+      hi: "जीवनवृत्त (CV)"
     }
-    document.title = "Welcome!";
   };
-  applyWelcomeTitle();
-  window.addEventListener("pageshow", applyWelcomeTitle);
-  window.addEventListener("focus", applyWelcomeTitle);
-  window.addEventListener("languagechange", applyWelcomeTitle);
+
+  const resolvePageKey = () => {
+    const normPath = window.location.pathname
+      .replace(/\/index\.html$/i, "")
+      .replace(/^\/+|\/+$/g, "")
+      .toLowerCase();
+    const slug = normPath.split("/").pop() || "";
+    if (slug === "risk-validation") return "professional";
+    if (slug === "artistic-projects") return "artistic";
+    if (slug === "cv") return "cv";
+    return "home";
+  };
+
+  const applyLocalizedTitle = () => {
+    const dict = titles[resolvePageKey()] || titles.home;
+    const rawPrimary = (navigator.languages && navigator.languages.length)
+      ? navigator.languages[0]
+      : (navigator.language || "en");
+    const tag = String(rawPrimary || "en").toLowerCase();
+    const base = tag.split("-")[0];
+    document.title = dict[tag] || dict[base] || dict.en;
+  };
+
+  applyLocalizedTitle();
+  window.addEventListener("pageshow", applyLocalizedTitle);
+  window.addEventListener("focus", applyLocalizedTitle);
+  window.addEventListener("languagechange", applyLocalizedTitle);
   document.addEventListener("visibilitychange", () => {
-    if (!document.hidden) applyWelcomeTitle();
+    if (!document.hidden) applyLocalizedTitle();
   });
 })();
 </script>
