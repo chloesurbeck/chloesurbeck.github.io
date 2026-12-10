@@ -192,16 +192,15 @@ body.home-split .quarto-about-trestles .about-link {
   border: 1.5px solid var(--plum) !important;
   background-color: transparent !important;
   border-radius: 6px;
-  padding: 0.4rem 0.9rem;
+  padding: 0.45rem 1.05rem;
   font-weight: 600;
-  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
 body.home-split .quarto-about-trestles .about-link:hover,
 body.home-split .quarto-about-trestles .about-link:focus-visible {
   background-color: var(--plum) !important;
   color: var(--lime) !important;
-  transform: translateY(-1px);
 }
 
 /* Right Panel: Deep Plum (#571B53) */
@@ -276,6 +275,55 @@ body.home-split .about-contents .tagline-banner {
   border: 1px solid rgba(175, 161, 193, 0.42);
 }
 
+.split-panel-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  margin-bottom: 1.1rem;
+  border-bottom: 1px solid rgba(175, 161, 193, 0.28);
+}
+
+.split-panel-header h3 {
+  margin-top: 0 !important;
+  margin-bottom: 0.75rem;
+  font-size: 1.08rem !important;
+  letter-spacing: 0.04em !important;
+}
+
+.split-social-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.split-social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.32rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+  background-color: transparent !important;
+  text-decoration: none !important;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.split-social-btn:hover,
+.split-social-btn:focus-visible {
+  color: var(--lavender) !important;
+  border-color: var(--lavender) !important;
+  background-color: rgba(175, 161, 193, 0.12) !important;
+  text-decoration: none !important;
+}
+
+.split-panel-body {
+  flex: 1 1 auto;
+}
+
 .split-panel-body h3 {
   margin-top: 0 !important;
   margin-bottom: 1rem;
@@ -319,7 +367,7 @@ body.home-split .about-contents .tagline-banner {
   display: block;
 }
 
-/* Unified CTA Buttons (#CAF88A default -> #F0ECE4 on hover) */
+/* Unified CTA Buttons (#CAF88A default -> #F0ECE4 on hover, stationary) */
 .home-cta-btn {
   display: inline-block;
   width: 100%;
@@ -333,7 +381,7 @@ body.home-split .about-contents .tagline-banner {
   background-color: var(--lime);
   color: var(--ink) !important;
   border: 2px solid var(--lime);
-  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .home-cta-btn:hover,
@@ -341,8 +389,6 @@ body.home-split .about-contents .tagline-banner {
   background-color: var(--cream);
   border-color: var(--cream);
   color: var(--ink) !important;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(31, 33, 20, 0.28);
 }
 
 @media (max-width: 767.98px) {
@@ -365,13 +411,11 @@ body.home-split .nav-card {
   border: 1px solid rgba(175, 161, 193, 0.45);
   border-radius: 10px;
   background-color: rgba(31, 33, 20, 0.28);
-  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  transition: border-color 0.15s ease;
 }
 
 body.home-split .nav-card:hover {
-  transform: translateY(-2px);
   border-color: var(--lime);
-  box-shadow: 0 8px 20px rgba(31, 33, 20, 0.28);
 }
 
 body.home-split .nav-card h4 {
@@ -490,12 +534,11 @@ body:not(.home-split) .sidebar nav[role="doc-toc"] ul > li > a:hover {
   border: 1px solid var(--lavender);
   border-radius: 10px;
   background-color: #ffffff;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 0.15s ease;
 }
 
 .nav-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(87, 27, 83, 0.1);
+  border-color: var(--plum);
 }
 
 /* ==========================================================================

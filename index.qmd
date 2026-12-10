@@ -1,6 +1,8 @@
 ---
 title: "Chloe Surbeck"
-subtitle: "Phuong Lan Tanaka · she/her"
+pagetitle: "Welcome!"
+title-prefix: ""
+subtitle: "she/her"
 page-layout: full
 toc: false
 body-classes: home-split
@@ -10,18 +12,9 @@ about:
   image-shape: rounded
   image-width: 280px
   links:
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/chloesurbeck/
-    - icon: github
-      text: GitHub
-      href: https://github.com/chloesurbeck
-    - icon: twitter-x
-      text: X
-      href: https://www.x.com/phuonglantanaka
-    - icon: youtube
-      text: YouTube
-      href: https://www.youtube.com/@phuonglantanaka
+    - icon: envelope
+      text: Contact Me
+      href: mailto:chloesurbeck@gmail.com
 ---
 
 ### micro biography
@@ -33,9 +26,18 @@ Chloe (**she/her**) is a data scientist, quantitative analyst, and long-time vis
 :::: {.dual-split-grid}
 
 ::: {.split-panel}
-::: {.split-panel-body}
+::: {.split-panel-header}
 ### Professional Snapshot
 
+```{=html}
+<div class="split-social-row">
+  <a href="https://www.linkedin.com/in/chloesurbeck/" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
+  <a href="https://github.com/chloesurbeck" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+</div>
+```
+:::
+
+::: {.split-panel-body}
 - **Academic Background:** Master of Data Science (MDS), University of British Columbia (Vancouver, BC); B.B.A. in Economics, Temple University (Philadelphia, PA).
 - **Work Background:** Quantitative, operations, and portfolio analytics roles at Janney Montgomery Scott and Kenvue.
 - **Technical Focus:** Credit & market risk modeling (1st Line), independent model validation & governance (2nd Line, SR 11-7 / SR 26-2 / OSFI E-23), Python, R, SQL, and statistical inference.
@@ -49,9 +51,18 @@ Explore unified 3-act model validation reports (Quant Build, MRM Audit, Governan
 :::
 
 ::: {.split-panel}
-::: {.split-panel-body}
-### Artistic Background
+::: {.split-panel-header}
+### Artistic History
 
+```{=html}
+<div class="split-social-row">
+  <a href="https://www.x.com/phuonglantanaka" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i> X</a>
+  <a href="https://www.youtube.com/@phuonglantanaka" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-youtube"></i> YouTube</a>
+</div>
+```
+:::
+
+::: {.split-panel-body}
 - **Drawing History:** Drawing and making visual art since childhood—developing a studio practice alongside quantitative work as a way to slow down, observe, and tell stories.
 - **Mediums:** Pencil and ink sketches, mixed-media collage, digital illustration, and rough frame-by-frame animation.
 - **Project Focuses:** Character studies, tactile analog-meets-digital textures, everyday vignettes, and expressive visual storytelling.
