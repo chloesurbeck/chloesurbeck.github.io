@@ -8,9 +8,7 @@ toc: false
 ---
 
 :::: {.art-intro-bar}
-Most of what lives here starts in margins, transit notebooks, or scrap folders—quick observational gesture studies, overheard fragments, and rough timing thumbnails captured before an idea gets over-polished.
-
-From there, pieces either stay deliberately raw as process sketches and storyboards or get built up across physical and digital layers: scanning ink and pencil drafts, cutting in found paper and photographic ephemera, and testing rhythm through rough animatics. Collecting finished work alongside works-in-progress keeps the full arc visible—from the first loose line that caught a mood to the final composition.
+Almost everything here begins as an illegible rough sketch that goes through a few passes until the intent clicks, and from there I let the idea dictate the medium. I've been drawing since childhood, picking up habits from Calvin and Hobbes, Meanwhile, Panty & Stocking with Garterbelt, and Mononoke—a mix of expressive linework, bold pacing, and surreal detail. I'm drawn to small, slightly strange everyday moments and the tactile charm of hand-made imperfections, so I keep early drafts handy when building the finished piece.
 ::::
 
 ```{=html}
