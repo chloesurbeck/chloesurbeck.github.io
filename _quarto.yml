@@ -10,6 +10,8 @@ project:
 website:
   title: "PHUONG LAN TANAKA"
   favicon: images/favicon.jpg
+  image: images/chloe_inside_edition.png
+  open-graph: true
   search: true
   navbar:
     left:

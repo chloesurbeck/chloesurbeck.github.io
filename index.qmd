@@ -38,13 +38,13 @@ Chloe (**she/her**) is a data scientist, quantitative analyst, and long-time vis
 :::
 
 ::: {.split-panel-body}
-- **Academic Background:** Master of Data Science (MDS), University of British Columbia (Vancouver, BC); B.B.A. in Economics, Temple University (Philadelphia, PA).
-- **Work Background:** Quantitative, operations, and portfolio analytics roles at Janney Montgomery Scott and Kenvue.
-- **Technical Focus:** Credit & market risk modeling (1st Line), independent model validation & governance (2nd Line, SR 11-7 / SR 26-2 / OSFI E-23), Python, R, SQL, and statistical inference.
+**UBC MDS '27** · B.B.A. Economics (Temple) · Ex-Janney & Kenvue.
+
+Focus: **Quantitative Risk Modeling** (1st Line) & **Model Risk Management** (2nd Line).
 :::
 
 ::: {.split-panel-footer}
-Explore unified 3-act model validation reports (Quant Build, MRM Audit, Governance Synthesis), audited GitHub repositories, and interactive risk projects across the UBC MDS curriculum.
+Model validation reports, governance notes, and audited risk repositories.
 
 [Risk & Validation](risk-validation.qmd){.home-cta-btn}
 :::
@@ -63,13 +63,13 @@ Explore unified 3-act model validation reports (Quant Build, MRM Audit, Governan
 :::
 
 ::: {.split-panel-body}
-- **Drawing History:** Drawing and making visual art since childhood—developing a studio practice alongside quantitative work as a way to slow down, observe, and tell stories.
-- **Mediums:** Pencil and ink sketches, mixed-media collage, digital illustration, and rough frame-by-frame animation.
-- **Project Focuses:** Character studies, tactile analog-meets-digital textures, everyday vignettes, and expressive visual storytelling.
+Visual artist & animator publishing as **Phuong Lan Tanaka**.
+
+Mediums: **Sketches, mixed-media collage, digital illustration & rough animation**.
 :::
 
 ::: {.split-panel-footer}
-Check out my multi-medium visual arts portfolio—sketches, collage, digital illustration, and rough animation works by **Phuong Lan Tanaka** (2020–2025).
+Multi-medium visual arts gallery and animation works (2020–2025).
 
 [Artistic Projects](artistic-projects.qmd){.home-cta-btn}
 :::

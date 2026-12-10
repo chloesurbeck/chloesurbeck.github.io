@@ -1,49 +1,111 @@
 ---
 title: "Artistic Projects"
-subtitle: "Phuong Lan Tanaka · Visual Art, Collage & Animation Portfolio"
+subtitle: "Phuong Lan Tanaka · Visual Art, Collage & Animation Portfolio (2020–2025)"
 page-layout: full
 toc: false
+lightbox: true
 ---
 
-:::: {.art-gallery}
+:::: {.art-intro-bar}
+**Studio Practice:** Drawing and making visual art since childhood—combining pencil and ink linework, mixed-media collage, digital illustration, and rough frame-by-frame animation to explore character studies, tactile analog-meets-digital textures, and everyday visual storytelling. *Click any piece below to inspect full-size.*
+::::
 
-::: {.art-piece}
-![](images/art/girl_on_the_beach_2025.jpg){.art-img alt="Girl on the Beach (Sketch), 2025"}
-
-<p class="art-caption">Girl on the Beach (Sketch), 2025</p>
-:::
-
-::: {.art-piece}
-![](images/art/mp3_vs_cd_2024.jpg){.art-img alt="MP3 vs CD (Collage and Illustration), 2024"}
-
-<p class="art-caption">MP3 vs CD (Collage and Illustration), 2024</p>
-:::
-
-::: {.art-piece}
-![](images/art/filia_2023.jpg){.art-img alt="Filia (Photo and Illustration), 2023"}
-
-<p class="art-caption">Filia (Photo and Illustration), 2023</p>
-:::
-
-::: {.art-piece}
-![](images/art/dylan_keyboard_2022.gif){.art-img alt="Dylan Keyboard (Animation and Collage), 2022"}
-
-<p class="art-caption">Dylan Keyboard (Animation and Collage), 2022</p>
-:::
-
-::: {.art-piece}
-![](images/art/wolf_tulpa_woman_1_2021.jpg){.art-img alt="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021"}
-![](images/art/wolf_tulpa_woman_2_2021.jpg){.art-img alt="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021"}
-
-<p class="art-caption">Wolf Tulpa Woman (Sketch and Illustration), 2021</p>
-:::
-
-::: {.art-piece}
-<div class="art-video-wrapper">
-<iframe width="870" height="490" src="https://www.youtube.com/embed/VFMaqoUMZHM" title="Tangarine (Rough Animation), 2020" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+```{=html}
+<div class="art-filter-bar" role="group" aria-label="Filter artistic projects by medium">
+  <button type="button" class="art-filter-pill active" data-filter="all">All</button>
+  <button type="button" class="art-filter-pill" data-filter="sketch">Sketch &amp; Illustration</button>
+  <button type="button" class="art-filter-pill" data-filter="collage">Collage</button>
+  <button type="button" class="art-filter-pill" data-filter="animation">Animation</button>
 </div>
+```
 
-<p class="art-caption">Tangarine (Rough Animation), 2020</p>
+:::: {.art-grid}
+
+::: {.art-card data-category="sketch"}
+![](images/art/girl_on_the_beach_2025.jpg){.art-thumb group="gallery" description="Girl on the Beach (Sketch), 2025" alt="Girl on the Beach (Sketch), 2025"}
+
+::: {.art-card-meta}
+**Girl on the Beach**  
+<span class="art-meta-sub">Sketch · 2025</span>
+:::
+:::
+
+::: {.art-card data-category="collage"}
+![](images/art/mp3_vs_cd_2024.jpg){.art-thumb group="gallery" description="MP3 vs CD (Collage and Illustration), 2024" alt="MP3 vs CD (Collage and Illustration), 2024"}
+
+::: {.art-card-meta}
+**MP3 vs CD**  
+<span class="art-meta-sub">Collage &amp; Illustration · 2024</span>
+:::
+:::
+
+::: {.art-card data-category="collage"}
+![](images/art/filia_2023.jpg){.art-thumb group="gallery" description="Filia (Photo and Illustration), 2023" alt="Filia (Photo and Illustration), 2023"}
+
+::: {.art-card-meta}
+**Filia**  
+<span class="art-meta-sub">Photo &amp; Illustration · 2023</span>
+:::
+:::
+
+::: {.art-card data-category="animation collage"}
+![](images/art/dylan_keyboard_2022.gif){.art-thumb group="gallery" description="Dylan Keyboard (Animation and Collage), 2022" alt="Dylan Keyboard (Animation and Collage), 2022"}
+
+::: {.art-card-meta}
+**Dylan Keyboard**  
+<span class="art-meta-sub">Animation &amp; Collage · 2022</span>
+:::
+:::
+
+::: {.art-card data-category="sketch"}
+![](images/art/wolf_tulpa_woman_1_2021.jpg){.art-thumb group="gallery" description="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021" alt="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021"}
+
+::: {.art-card-meta}
+**Wolf Tulpa Woman (Part 1)**  
+<span class="art-meta-sub">Sketch &amp; Illustration · 2021</span>
+:::
+:::
+
+::: {.art-card data-category="sketch"}
+![](images/art/wolf_tulpa_woman_2_2021.jpg){.art-thumb group="gallery" description="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021" alt="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021"}
+
+::: {.art-card-meta}
+**Wolf Tulpa Woman (Part 2)**  
+<span class="art-meta-sub">Sketch &amp; Illustration · 2021</span>
+:::
 :::
 
 ::::
+
+::: {.art-featured-video data-category="animation"}
+### Featured Animation
+
+<div class="art-video-wrapper">
+<iframe src="https://www.youtube.com/embed/VFMaqoUMZHM" title="Tangarine (Rough Animation), 2020" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+<p class="art-caption"><strong>Tangarine</strong> — Rough Animation · 2020</p>
+:::
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const buttons = document.querySelectorAll(".art-filter-pill");
+  const cards = document.querySelectorAll(".art-card, .art-featured-video");
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const selected = btn.getAttribute("data-filter");
+      buttons.forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+
+      cards.forEach(function (card) {
+        const cats = (card.getAttribute("data-category") || "").split(/\s+/);
+        const show = selected === "all" || cats.includes(selected);
+        card.style.display = show ? "" : "none";
+      });
+    });
+  });
+});
+</script>
+```
