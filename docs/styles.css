@@ -79,13 +79,20 @@ button:focus-visible {
   left: 0;
   bottom: 0;
   width: var(--sidebar-w);
-  background-color: var(--cream);
-  border-right: 1px solid var(--lavender);
+  background-color: var(--ink);
+  color: var(--cream);
+  border-right: 1px solid rgba(175, 161, 193, 0.35);
   padding: 3rem 1.75rem 2rem 2.15rem;
   display: flex;
   flex-direction: column;
   z-index: 1030;
   overflow-y: auto;
+}
+
+.site-sidebar a:focus-visible,
+.site-sidebar button:focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 2px;
 }
 
 .sidebar-top-bar {
@@ -102,13 +109,13 @@ button:focus-visible {
 .sidebar-brand {
   display: inline-block;
   text-decoration: none !important;
-  color: var(--ink) !important;
+  color: var(--cream) !important;
   transition: color 0.15s ease;
 }
 
 .sidebar-brand:hover,
 .sidebar-brand:focus-visible {
-  color: var(--plum) !important;
+  color: var(--lime) !important;
 }
 
 .sidebar-name-text {
@@ -125,7 +132,6 @@ button:focus-visible {
   max-width: 195px;
   width: 100%;
   height: auto;
-  mix-blend-mode: multiply;
 }
 
 .sidebar-alias {
@@ -134,7 +140,7 @@ button:focus-visible {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--plum);
+  color: var(--lavender);
 }
 
 .sidebar-mobile-toggle {
@@ -144,18 +150,20 @@ button:focus-visible {
   min-width: 44px;
   min-height: 44px;
   padding: 0;
-  border: 1.5px solid var(--plum);
+  border: 1.5px solid var(--cream);
   border-radius: 6px;
   background-color: transparent;
-  color: var(--plum);
+  color: var(--cream);
   font-size: 1.45rem;
   cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
 .sidebar-mobile-toggle:hover,
 .sidebar-mobile-toggle:focus-visible {
-  background-color: var(--plum);
-  color: var(--lime);
+  background-color: var(--lime);
+  border-color: var(--lime);
+  color: var(--ink);
 }
 
 .sidebar-collapsible {
@@ -179,25 +187,25 @@ button:focus-visible {
   font-size: 1.04rem;
   font-weight: 500;
   letter-spacing: 0.01em;
-  color: var(--ink) !important;
+  color: var(--cream) !important;
   text-decoration: none !important;
   transition: color 0.15s ease;
 }
 
 .sidebar-nav-link:hover,
 .sidebar-nav-link:focus-visible {
-  color: var(--plum) !important;
+  color: var(--lime) !important;
   text-decoration: underline !important;
-  text-decoration-color: var(--plum);
+  text-decoration-color: var(--lime);
   text-decoration-thickness: 2px;
   text-underline-offset: 5px;
 }
 
 .sidebar-nav-link.active {
-  color: var(--plum) !important;
+  color: var(--lime) !important;
   font-weight: 700;
   text-decoration: underline !important;
-  text-decoration-color: var(--plum);
+  text-decoration-color: var(--lime);
   text-decoration-thickness: 2px;
   text-underline-offset: 5px;
 }
@@ -213,9 +221,9 @@ button:focus-visible {
   gap: 0.45rem;
   padding: 0.48rem 1.05rem;
   border-radius: 6px;
-  border: 1.5px solid var(--plum);
+  border: 1.5px solid var(--cream);
   background-color: transparent;
-  color: var(--plum) !important;
+  color: var(--cream) !important;
   font-size: 0.92rem;
   font-weight: 700;
   text-decoration: none !important;
@@ -224,19 +232,19 @@ button:focus-visible {
 
 .sidebar-contact-btn:hover,
 .sidebar-contact-btn:focus-visible {
-  background-color: var(--plum);
-  border-color: var(--plum);
-  color: var(--lime) !important;
+  background-color: var(--lime);
+  border-color: var(--lime);
+  color: var(--ink) !important;
 }
 
 .sidebar-footer {
   margin-top: auto;
   padding-top: 1.5rem;
-  border-top: 1px solid rgba(175, 161, 193, 0.55);
+  border-top: 1px solid rgba(175, 161, 193, 0.3);
   font-size: 0.78rem;
   line-height: 1.5;
-  color: var(--ink);
-  opacity: 0.78;
+  color: var(--lavender);
+  opacity: 0.92;
 }
 
 .sidebar-footer p {
