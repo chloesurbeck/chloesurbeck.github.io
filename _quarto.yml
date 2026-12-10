@@ -26,6 +26,8 @@ format:
       - cosmo
       - brand
     css: styles.css
-    include-in-header: _tab-titles.html
+    include-in-header:
+      - _fonts.html
+      - _tab-titles.html
     include-before-body: _sidebar.html
     toc: true

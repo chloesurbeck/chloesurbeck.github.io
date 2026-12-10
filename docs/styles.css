@@ -16,7 +16,17 @@
 
   --sidebar-w: 265px;
 
+  /* Site-Wide 3-Tier Typography System
+     1. Titles & Headers:               Futura (with Jost / Century Gothic geometric fallback)
+     2. Text Boxes & Body Prose:        Helvetica
+     3. Subheaders, Card Font & Links:  Montserrat */
+  --font-display: "Futura", "Futura PT", "Jost", "Century Gothic", sans-serif;
+  --font-body: "Helvetica", "Helvetica Neue", Arial, sans-serif;
+  --font-ui: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
   /* Bootstrap / Quarto Semantic Overrides — Strictly Locked to the 5 Colors */
+  --bs-font-sans-serif: var(--font-body);
+  --bs-body-font-family: var(--font-body);
   --bs-white: var(--cream);
   --bs-light: var(--cream);
   --bs-dark: var(--ink);
@@ -38,6 +48,80 @@ html,
 body {
   background-color: var(--cream);
   color: var(--ink);
+  font-family: var(--font-body);
+}
+
+/* ==========================================================================
+   Site-Wide Typography Mapping (Applies Across All Pages & Sidebar)
+   ========================================================================== */
+
+/* 1. Futura — Titles & Primary Section Headers */
+h1,
+h2,
+h3,
+.title,
+.quarto-title .title,
+.sidebar-name-text {
+  font-family: var(--font-display);
+}
+
+/* 2. Helvetica — Text Boxes, Body Paragraphs & Bullet Prose */
+p,
+li,
+.about-bio-col p,
+.split-panel-body,
+.split-panel-body p,
+.cv-summary-banner,
+.cv-entry li,
+.cv-subrole li,
+.risk-status-card p,
+.art-intro-bar {
+  font-family: var(--font-body);
+}
+
+/* 3. Montserrat — Subheaders, Card UI/Metadata, Buttons, Pills & All Links */
+h4,
+h5,
+h6,
+.subtitle,
+.lead,
+a,
+button,
+.sidebar-alias,
+.sidebar-nav-link,
+.sidebar-contact-btn,
+.sidebar-footer,
+.sidebar-footer p,
+.split-social-btn,
+.home-cta-btn,
+.split-panel-footer,
+.split-panel-footer p,
+.art-card-meta,
+.art-meta-sub,
+.art-caption,
+.art-filter-pill,
+.cv-contact-row,
+.cv-filter-label,
+.cv-filter-pill,
+.cv-role-header,
+.cv-org-group-header,
+.cv-role-title-block strong,
+.cv-role-name,
+.cv-scope-subtitle,
+.cv-contract-note,
+.cv-date-badge,
+.cv-location,
+.cv-domain-tag,
+.cv-skill-card,
+.cv-skill-card p,
+.cv-skill-card h4,
+.scope-pill,
+.risk-status-card strong,
+.nav-card,
+#toc-title,
+.sidebar nav[role="doc-toc"] a,
+table thead th {
+  font-family: var(--font-ui);
 }
 
 ::selection {
