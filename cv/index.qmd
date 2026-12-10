@@ -1,5 +1,7 @@
 ---
 title: "Curriculum Vitae"
+pagetitle: "Curriculum Vitae"
+title-prefix: ""
 subtitle: "Complete Academic, Professional & Research History"
 page-layout: article
 toc: true

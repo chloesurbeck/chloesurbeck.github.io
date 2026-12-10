@@ -1,5 +1,7 @@
 ---
 title: "Artistic Projects"
+pagetitle: "Artistic Projects"
+title-prefix: ""
 subtitle: "Phuong Lan Tanaka · Visual Art, Collage & Animation Portfolio (2020–2025)"
 page-layout: full
 toc: false

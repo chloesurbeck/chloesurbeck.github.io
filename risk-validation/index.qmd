@@ -1,5 +1,7 @@
 ---
 title: "Risk & Validation"
+pagetitle: "Professional Projects"
+title-prefix: ""
 subtitle: "Quantitative Risk Modeling (1st Line) & Model Risk Management (2nd Line)"
 page-layout: full
 toc: false
