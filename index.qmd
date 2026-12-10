@@ -1,25 +1,23 @@
 ---
-title: "Chloe Surbeck"
-pagetitle: "Welcome!"
-title-prefix: ""
-subtitle: "she/her"
+pagetitle: "Chloe Surbeck · PHUONG LAN TANAKA"
 page-layout: full
 toc: false
-body-classes: home-split
-about:
-  template: trestles
-  image: images/chloe_inside_edition.png
-  image-shape: rounded
-  image-width: 280px
-  links:
-    - icon: envelope
-      text: Contact Me
-      href: mailto:chloesurbeck@gmail.com
+body-classes: home-about
 ---
 
+:::: {.about-hero-row}
+
+::: {.about-bio-col}
 ### micro biography
 
 Chloe (**she/her**) is a data scientist, quantitative analyst, and long-time visual artist originally from Philadelphia and currently based in Vancouver. She believes the most impactful solutions arise when you combine rigorous analytics, thoughtful design, and genuine human connection—and she builds both her technical work and creative practice around this principle.
+:::
+
+::: {.about-illustration-col}
+![](images/chloe_inside_edition.png){.about-hero-illustration alt="Chloe Inside Edition brain-cutaway illustration"}
+:::
+
+::::
 
 ---
 
@@ -38,9 +36,7 @@ Chloe (**she/her**) is a data scientist, quantitative analyst, and long-time vis
 :::
 
 ::: {.split-panel-body}
-**UBC MDS '27** · B.B.A. Economics (Temple) · Ex-Janney & Kenvue.
-
-Focus: **Quantitative Risk Modeling** (1st Line) & **Model Risk Management** (2nd Line).
+I'm pursuing an **MS in Data Science** from the University of British Columbia and hold a **BBA in Economics** from Temple University. My professional experience spans front-line securities trade controls as well as executive BI and threshold visualization. Combining strict data governance with clear visual diagnostics is what drives my focus on **credit & tail-risk modeling** and **independent model validation (MRM)**.
 :::
 
 ::: {.split-panel-footer}
@@ -63,13 +59,11 @@ Model validation reports, governance notes, and audited risk repositories.
 :::
 
 ::: {.split-panel-body}
-Visual artist & animator publishing as **Phuong Lan Tanaka**.
-
-Mediums: **Sketches, mixed-media collage, digital illustration & rough animation**.
+I publish visual art and rough animation as **Phuong Lan Tanaka**, drawing from **nostalgic media**, **zine textures**, and **offbeat humor**. My studio practice spans loose sketchbook linework, halftone photo-collage, and frame-by-frame motion. Dropping stylized characters into tactile, slightly surreal everyday scenes is how I explore **visual storytelling** and **playful contrast**.
 :::
 
 ::: {.split-panel-footer}
-Multi-medium visual arts gallery and animation works (2020–2025).
+Selected sketches, collages, and rough animations (2020–2025).
 
 [Artistic Projects](artistic-projects.qmd){.home-cta-btn}
 :::

@@ -1,0 +1,77 @@
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top-bar">
+    <div class="sidebar-identity">
+      <a href="./index.html" class="sidebar-brand" data-site-href="index.html" aria-label="Chloe Surbeck — Return to About page">
+        <!-- Swap in hand-written name image when ready:
+        <img src="./images/written-name.png" data-site-src="images/written-name.png" alt="Chloe Surbeck" class="sidebar-written-name">
+        -->
+        <span class="sidebar-name-text">CHLOE SURBECK</span>
+      </a>
+      <p class="sidebar-alias">PHUONG LAN TANAKA</p>
+    </div>
+    <button type="button" class="sidebar-mobile-toggle" id="sidebar-mobile-toggle" aria-expanded="false" aria-controls="sidebar-collapsible" aria-label="Toggle navigation menu">
+      <i class="bi bi-list" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <div class="sidebar-collapsible" id="sidebar-collapsible">
+    <nav class="sidebar-nav" aria-label="Primary pages">
+      <a href="./risk-validation.html" class="sidebar-nav-link" data-site-href="risk-validation.html">Risk &amp; Validation</a>
+      <a href="./cv.html" class="sidebar-nav-link" data-site-href="cv.html">CV</a>
+      <a href="./artistic-projects.html" class="sidebar-nav-link" data-site-href="artistic-projects.html">Artistic Projects</a>
+    </nav>
+
+    <div class="sidebar-contact-wrap">
+      <a href="mailto:chloesurbeck@gmail.com" class="sidebar-contact-btn">
+        <i class="bi bi-envelope" aria-hidden="true"></i>
+        <span>Contact Me</span>
+      </a>
+    </div>
+
+    <footer class="sidebar-footer">
+      <p>&copy; 2026 Chloe Surbeck<br>PHUONG LAN TANAKA</p>
+    </footer>
+  </div>
+</aside>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const offsetMeta = document.querySelector('meta[name="quarto:offset"]');
+  const offset = offsetMeta ? offsetMeta.getAttribute("content") : "./";
+
+  document.querySelectorAll("[data-site-href]").forEach(function (el) {
+    const target = el.getAttribute("data-site-href");
+    if (target) el.setAttribute("href", offset + target);
+  });
+
+  document.querySelectorAll("[data-site-src]").forEach(function (el) {
+    const target = el.getAttribute("data-site-src");
+    if (target) el.setAttribute("src", offset + target);
+  });
+
+  const currentFile = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
+  document.querySelectorAll(".sidebar-nav-link").forEach(function (link) {
+    const targetFile = (link.getAttribute("data-site-href") || "").toLowerCase();
+    if (currentFile === targetFile) {
+      link.classList.add("active");
+      link.setAttribute("aria-current", "page");
+    }
+  });
+
+  const toggle = document.getElementById("sidebar-mobile-toggle");
+  const collapsible = document.getElementById("sidebar-collapsible");
+  if (toggle && collapsible) {
+    toggle.addEventListener("click", function () {
+      const open = collapsible.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && collapsible.classList.contains("is-open")) {
+        collapsible.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.focus();
+      }
+    });
+  }
+});
+</script>

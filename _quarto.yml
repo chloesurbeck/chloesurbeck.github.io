@@ -12,20 +12,11 @@ website:
   favicon: images/favicon.jpg
   image: images/chloe_inside_edition.png
   open-graph: true
-  search: true
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - href: risk-validation.qmd
-        text: Risk & Validation
-      - href: artistic-projects.qmd
-        text: Artistic Projects
-      # Reserved for future launch (DO NOT ADD YET):
-      # - href: metric-monday.qmd
-      #   text: Metric Monday
-  page-footer:
-    left: "© 2026 Chloe Surbeck (Phuong Lan Tanaka). All Rights Reserved."
+  search: false
+  navbar: false
+  # Reserved for future launch (DO NOT ADD YET):
+  # - href: metric-monday.qmd
+  #   text: Metric Monday
 
 format:
   html:
@@ -33,4 +24,5 @@ format:
       - cosmo
       - brand
     css: styles.css
+    include-before-body: _sidebar.html
     toc: true
