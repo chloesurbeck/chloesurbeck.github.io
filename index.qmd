@@ -9,9 +9,13 @@ body-classes: home-about
 :::: {.about-hero-row}
 
 ::: {.about-bio-col}
-### micro biography
+### Hi, I'm Chloe (she/her)
 
-Chloe (**she/her**) is a data scientist, quantitative analyst, and long-time visual artist originally from Philadelphia and currently based in Vancouver. She believes the most impactful solutions arise when you combine rigorous analytics, thoughtful design, and genuine human connection—and she builds both her technical work and creative practice around this principle.
+I'm a Philadelphia-born, Vancouver-based quantitative data scientist and visual artist interested in making sense of complicated worlds and translating them clearly, grounded in human context.
+
+Instead of siloing these interests, I let them build on one another—both train me to slow down and notice structure, proportion, and the details beneath surface assumptions.
+
+An artist's eye draws me toward clear, intuitive diagnostics people can genuinely see and trust, while an analyst's rigor gives my creative work structure and intention.
 :::
 
 ::: {.about-illustration-col}

@@ -368,6 +368,10 @@ body.home-about main.content {
   color: var(--ink);
   font-size: 1.02rem;
   line-height: 1.72;
+  margin-bottom: 0.85rem;
+}
+
+.about-bio-col p:last-child {
   margin-bottom: 0;
 }
 
