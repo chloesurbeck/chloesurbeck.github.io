@@ -1,7 +1,7 @@
 <aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
   <div class="sidebar-top-bar">
     <div class="sidebar-identity">
-      <a href="./index.html" class="sidebar-brand" data-site-href="index.html" aria-label="Chloe Surbeck — Return to About page">
+      <a href="/" class="sidebar-brand" aria-label="Chloe Surbeck — Return to About page">
         <!-- Swap in hand-written name image when ready:
         <img src="./images/written-name.png" data-site-src="images/written-name.png" alt="Chloe Surbeck" class="sidebar-written-name">
         -->
@@ -16,9 +16,8 @@
 
   <div class="sidebar-collapsible" id="sidebar-collapsible">
     <nav class="sidebar-nav" aria-label="Primary pages">
-      <a href="./risk-validation.html" class="sidebar-nav-link" data-site-href="risk-validation.html">Risk &amp; Validation</a>
-      <a href="./cv.html" class="sidebar-nav-link" data-site-href="cv.html">CV</a>
-      <a href="./artistic-projects.html" class="sidebar-nav-link" data-site-href="artistic-projects.html">Artistic Projects</a>
+      <a href="/risk-validation/" class="sidebar-nav-link" data-route="risk-validation">Risk &amp; Validation</a>
+      <a href="/artistic-projects/" class="sidebar-nav-link" data-route="artistic-projects">Illustrations &amp; Animations</a>
     </nav>
 
     <div class="sidebar-contact-wrap">
@@ -36,23 +35,15 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-  const offsetMeta = document.querySelector('meta[name="quarto:offset"]');
-  const offset = offsetMeta ? offsetMeta.getAttribute("content") : "./";
+  const normPath = window.location.pathname
+    .replace(/\/index\.html$/i, "")
+    .replace(/^\/+|\/+$/g, "")
+    .toLowerCase();
+  const currentSegment = normPath.split("/").pop() || "";
 
-  document.querySelectorAll("[data-site-href]").forEach(function (el) {
-    const target = el.getAttribute("data-site-href");
-    if (target) el.setAttribute("href", offset + target);
-  });
-
-  document.querySelectorAll("[data-site-src]").forEach(function (el) {
-    const target = el.getAttribute("data-site-src");
-    if (target) el.setAttribute("src", offset + target);
-  });
-
-  const currentFile = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
   document.querySelectorAll(".sidebar-nav-link").forEach(function (link) {
-    const targetFile = (link.getAttribute("data-site-href") || "").toLowerCase();
-    if (currentFile === targetFile) {
+    const targetSlug = (link.getAttribute("data-route") || "").toLowerCase();
+    if (targetSlug && currentSegment === targetSlug) {
       link.classList.add("active");
       link.setAttribute("aria-current", "page");
     }

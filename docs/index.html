@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Welcome!</title>
+<title>about</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -57,41 +57,10 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script>
-(() => {
-  const greetings = {
-    en: "Welcome!",
-    es: "¡Bienvenidos!",
-    fr: "Bienvenue !",
-    nl: "Welkom!",
-    de: "Willkommen!",
-    pt: "Boas-vindas!",
-    it: "Benvenuti!",
-    vi: "Chào mừng!",
-    ja: "ようこそ！",
-    ko: "환영합니다!",
-    "zh-tw": "歡迎！",
-    "zh-hk": "歡迎！",
-    zh: "欢迎！",
-    ar: "أهلاً وسهلاً!",
-    hi: "स्वागत है!"
-  };
-  const prefs = navigator.languages?.length ? navigator.languages : [navigator.language || "en"];
-  for (const raw of prefs) {
-    const tag = raw.toLowerCase();
-    const base = tag.split("-")[0];
-    const match = greetings[tag] || greetings[base];
-    if (match) {
-      document.title = match;
-      break;
-    }
-  }
-})();
-</script>
 
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Welcome!">
+<meta property="og:title" content="about">
 <meta property="og:image" content="images/chloe_inside_edition.png">
 <meta property="og:site_name" content="PHUONG LAN TANAKA">
 <meta property="og:image:alt" content="Chloe Inside Edition brain-cutaway illustration">
@@ -110,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
 <aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
   <div class="sidebar-top-bar">
     <div class="sidebar-identity">
-      <a href="./index.html" class="sidebar-brand" data-site-href="index.html" aria-label="Chloe Surbeck — Return to About page">
+      <a href="./" class="sidebar-brand" aria-label="Chloe Surbeck — Return to About page">
         <!-- Swap in hand-written name image when ready:
         <img src="./images/written-name.png" data-site-src="images/written-name.png" alt="Chloe Surbeck" class="sidebar-written-name">
         -->
@@ -125,9 +94,8 @@ ul.task-list li input[type="checkbox"] {
 
   <div class="sidebar-collapsible" id="sidebar-collapsible">
     <nav class="sidebar-nav" aria-label="Primary pages">
-      <a href="./risk-validation.html" class="sidebar-nav-link" data-site-href="risk-validation.html">Risk &amp; Validation</a>
-      <a href="./cv.html" class="sidebar-nav-link" data-site-href="cv.html">CV</a>
-      <a href="./artistic-projects.html" class="sidebar-nav-link" data-site-href="artistic-projects.html">Artistic Projects</a>
+      <a href="./risk-validation/" class="sidebar-nav-link" data-route="risk-validation">Risk &amp; Validation</a>
+      <a href="./artistic-projects/" class="sidebar-nav-link" data-route="artistic-projects">Illustrations &amp; Animations</a>
     </nav>
 
     <div class="sidebar-contact-wrap">
@@ -145,23 +113,15 @@ ul.task-list li input[type="checkbox"] {
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-  const offsetMeta = document.querySelector('meta[name="quarto:offset"]');
-  const offset = offsetMeta ? offsetMeta.getAttribute("content") : "./";
+  const normPath = window.location.pathname
+    .replace(/\/index\.html$/i, "")
+    .replace(/^\/+|\/+$/g, "")
+    .toLowerCase();
+  const currentSegment = normPath.split("/").pop() || "";
 
-  document.querySelectorAll("[data-site-href]").forEach(function (el) {
-    const target = el.getAttribute("data-site-href");
-    if (target) el.setAttribute("href", offset + target);
-  });
-
-  document.querySelectorAll("[data-site-src]").forEach(function (el) {
-    const target = el.getAttribute("data-site-src");
-    if (target) el.setAttribute("src", offset + target);
-  });
-
-  const currentFile = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
   document.querySelectorAll(".sidebar-nav-link").forEach(function (link) {
-    const targetFile = (link.getAttribute("data-site-href") || "").toLowerCase();
-    if (currentFile === targetFile) {
+    const targetSlug = (link.getAttribute("data-route") || "").toLowerCase();
+    if (targetSlug && currentSegment === targetSlug) {
       link.classList.add("active");
       link.setAttribute("aria-current", "page");
     }
@@ -203,16 +163,19 @@ document.addEventListener("DOMContentLoaded", function () {
 <section id="professional-snapshot" class="level3 split-panel-header">
 <h3 class="anchored" data-anchor-id="professional-snapshot">Professional Snapshot</h3>
 <div class="split-social-row">
+  <a href="cv/" class="split-social-btn"><i class="bi bi-file-earmark-text-fill"></i> CV</a>
   <a href="https://www.linkedin.com/in/chloesurbeck/" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
   <a href="https://github.com/chloesurbeck" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
 </div>
 </section>
 <div class="split-panel-body">
-<p>I’m pursuing an <strong>MS in Data Science</strong> from the University of British Columbia and hold a <strong>BBA in Economics</strong> from Temple University. My professional experience spans front-line securities trade controls as well as executive BI and threshold visualization. Combining strict data governance with clear visual diagnostics is what drives my focus on <strong>credit &amp; tail-risk modeling</strong> and <strong>independent model validation (MRM)</strong>.</p>
+<p>I’m pursuing an <strong>MS in Data Science</strong> from the University of British Columbia and hold a <strong>BBA in Economics</strong> from Temple University.</p>
+<p>My professional experience spans front-line securities trade controls as well as executive BI and threshold visualization.</p>
+<p>Combining strict data governance with clear visual diagnostics is what drives my focus on <strong>credit &amp; tail-risk modeling</strong> and <strong>independent model validation (MRM)</strong>.</p>
 </div>
 <div class="split-panel-footer">
 <p>Model validation reports, governance notes, and audited risk repositories.</p>
-<p><a href="./risk-validation.html" class="home-cta-btn">Risk &amp; Validation</a></p>
+<a href="risk-validation/" class="home-cta-btn">Professional Projects</a>
 </div>
 </div>
 <div class="split-panel">
@@ -224,11 +187,13 @@ document.addEventListener("DOMContentLoaded", function () {
 </div>
 </section>
 <div class="split-panel-body">
-<p>I publish visual art and rough animation as <strong>Phuong Lan Tanaka</strong>, drawing from <strong>nostalgic media</strong>, <strong>zine textures</strong>, and <strong>offbeat humor</strong>. My studio practice spans loose sketchbook linework, halftone photo-collage, and frame-by-frame motion. Dropping stylized characters into tactile, slightly surreal everyday scenes is how I explore <strong>visual storytelling</strong> and <strong>playful contrast</strong>.</p>
+<p>I publish visual art and rough animation as <strong>Phuong Lan Tanaka</strong>, drawing from <strong>nostalgic media</strong>, <strong>zine textures</strong>, and <strong>offbeat humor</strong>.</p>
+<p>My studio practice spans loose sketchbook linework, halftone photo-collage, and frame-by-frame motion.</p>
+<p>Dropping stylized characters into tactile, slightly surreal everyday scenes is how I explore <strong>visual storytelling</strong> and <strong>playful contrast</strong>.</p>
 </div>
 <div class="split-panel-footer">
 <p>Selected sketches, collages, and rough animations (2020–2025).</p>
-<p><a href="./artistic-projects.html" class="home-cta-btn">Artistic Projects</a></p>
+<a href="artistic-projects/" class="home-cta-btn">Artistic Projects</a>
 </div>
 </div>
 </div>

@@ -29,19 +29,19 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<link href="./images/favicon.jpg" rel="icon" type="image/jpeg">
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<link href="../images/favicon.jpg" rel="icon" type="image/jpeg">
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -88,7 +88,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Curriculum Vitae – PHUONG LAN TANAKA">
 <meta property="og:description" content="Complete Academic, Professional &amp; Research History">
 <meta property="og:image" content="images/chloe_inside_edition.png">
@@ -121,7 +121,7 @@ window.Quarto = {
 <aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
   <div class="sidebar-top-bar">
     <div class="sidebar-identity">
-      <a href="./index.html" class="sidebar-brand" data-site-href="index.html" aria-label="Chloe Surbeck — Return to About page">
+      <a href="../" class="sidebar-brand" aria-label="Chloe Surbeck — Return to About page">
         <!-- Swap in hand-written name image when ready:
         <img src="./images/written-name.png" data-site-src="images/written-name.png" alt="Chloe Surbeck" class="sidebar-written-name">
         -->
@@ -136,9 +136,8 @@ window.Quarto = {
 
   <div class="sidebar-collapsible" id="sidebar-collapsible">
     <nav class="sidebar-nav" aria-label="Primary pages">
-      <a href="./risk-validation.html" class="sidebar-nav-link" data-site-href="risk-validation.html">Risk &amp; Validation</a>
-      <a href="./cv.html" class="sidebar-nav-link" data-site-href="cv.html">CV</a>
-      <a href="./artistic-projects.html" class="sidebar-nav-link" data-site-href="artistic-projects.html">Artistic Projects</a>
+      <a href="../risk-validation/" class="sidebar-nav-link" data-route="risk-validation">Risk &amp; Validation</a>
+      <a href="../artistic-projects/" class="sidebar-nav-link" data-route="artistic-projects">Illustrations &amp; Animations</a>
     </nav>
 
     <div class="sidebar-contact-wrap">
@@ -156,23 +155,15 @@ window.Quarto = {
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-  const offsetMeta = document.querySelector('meta[name="quarto:offset"]');
-  const offset = offsetMeta ? offsetMeta.getAttribute("content") : "./";
+  const normPath = window.location.pathname
+    .replace(/\/index\.html$/i, "")
+    .replace(/^\/+|\/+$/g, "")
+    .toLowerCase();
+  const currentSegment = normPath.split("/").pop() || "";
 
-  document.querySelectorAll("[data-site-href]").forEach(function (el) {
-    const target = el.getAttribute("data-site-href");
-    if (target) el.setAttribute("href", offset + target);
-  });
-
-  document.querySelectorAll("[data-site-src]").forEach(function (el) {
-    const target = el.getAttribute("data-site-src");
-    if (target) el.setAttribute("src", offset + target);
-  });
-
-  const currentFile = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
   document.querySelectorAll(".sidebar-nav-link").forEach(function (link) {
-    const targetFile = (link.getAttribute("data-site-href") || "").toLowerCase();
-    if (currentFile === targetFile) {
+    const targetSlug = (link.getAttribute("data-route") || "").toLowerCase();
+    if (targetSlug && currentSegment === targetSlug) {
       link.classList.add("active");
       link.setAttribute("aria-current", "page");
     }

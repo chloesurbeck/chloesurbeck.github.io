@@ -2,8 +2,10 @@ project:
   type: website
   output-dir: docs
   render:
-    - "*.qmd"
-    - "!posts/**"
+    - "index.qmd"
+    - "cv/index.qmd"
+    - "risk-validation/index.qmd"
+    - "artistic-projects/index.qmd"
   resources:
     - CNAME
 

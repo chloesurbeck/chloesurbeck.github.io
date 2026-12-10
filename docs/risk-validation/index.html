@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Artistic Projects – PHUONG LAN TANAKA</title>
+<title>Risk &amp; Validation – PHUONG LAN TANAKA</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,22 +29,19 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<link href="./images/favicon.jpg" rel="icon" type="image/jpeg">
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
-<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<link href="../images/favicon.jpg" rel="icon" type="image/jpeg">
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -62,12 +59,11 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Artistic Projects – PHUONG LAN TANAKA">
-<meta property="og:description" content="Phuong Lan Tanaka · Visual Art, Collage &amp; Animation Portfolio (2020–2025)">
-<meta property="og:image" content="images/art/girl_on_the_beach_2025.jpg">
+<link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="Risk &amp; Validation – PHUONG LAN TANAKA">
+<meta property="og:description" content="Quantitative Risk Modeling (1st Line) &amp; Model Risk Management (2nd Line)">
+<meta property="og:image" content="images/chloe_inside_edition.png">
 <meta property="og:site_name" content="PHUONG LAN TANAKA">
-<meta property="og:image:alt" content="Girl on the Beach (Sketch), 2025">
 </head>
 
 <body class="quarto-light">
@@ -83,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
 <aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
   <div class="sidebar-top-bar">
     <div class="sidebar-identity">
-      <a href="./index.html" class="sidebar-brand" data-site-href="index.html" aria-label="Chloe Surbeck — Return to About page">
+      <a href="../" class="sidebar-brand" aria-label="Chloe Surbeck — Return to About page">
         <!-- Swap in hand-written name image when ready:
         <img src="./images/written-name.png" data-site-src="images/written-name.png" alt="Chloe Surbeck" class="sidebar-written-name">
         -->
@@ -98,9 +94,8 @@ ul.task-list li input[type="checkbox"] {
 
   <div class="sidebar-collapsible" id="sidebar-collapsible">
     <nav class="sidebar-nav" aria-label="Primary pages">
-      <a href="./risk-validation.html" class="sidebar-nav-link" data-site-href="risk-validation.html">Risk &amp; Validation</a>
-      <a href="./cv.html" class="sidebar-nav-link" data-site-href="cv.html">CV</a>
-      <a href="./artistic-projects.html" class="sidebar-nav-link" data-site-href="artistic-projects.html">Artistic Projects</a>
+      <a href="../risk-validation/" class="sidebar-nav-link" data-route="risk-validation">Risk &amp; Validation</a>
+      <a href="../artistic-projects/" class="sidebar-nav-link" data-route="artistic-projects">Illustrations &amp; Animations</a>
     </nav>
 
     <div class="sidebar-contact-wrap">
@@ -118,23 +113,15 @@ ul.task-list li input[type="checkbox"] {
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-  const offsetMeta = document.querySelector('meta[name="quarto:offset"]');
-  const offset = offsetMeta ? offsetMeta.getAttribute("content") : "./";
+  const normPath = window.location.pathname
+    .replace(/\/index\.html$/i, "")
+    .replace(/^\/+|\/+$/g, "")
+    .toLowerCase();
+  const currentSegment = normPath.split("/").pop() || "";
 
-  document.querySelectorAll("[data-site-href]").forEach(function (el) {
-    const target = el.getAttribute("data-site-href");
-    if (target) el.setAttribute("href", offset + target);
-  });
-
-  document.querySelectorAll("[data-site-src]").forEach(function (el) {
-    const target = el.getAttribute("data-site-src");
-    if (target) el.setAttribute("src", offset + target);
-  });
-
-  const currentFile = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
   document.querySelectorAll(".sidebar-nav-link").forEach(function (link) {
-    const targetFile = (link.getAttribute("data-site-href") || "").toLowerCase();
-    if (currentFile === targetFile) {
+    const targetSlug = (link.getAttribute("data-route") || "").toLowerCase();
+    if (targetSlug && currentSegment === targetSlug) {
       link.classList.add("active");
       link.setAttribute("aria-current", "page");
     }
@@ -160,8 +147,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Artistic Projects</h1>
-<p class="subtitle lead">Phuong Lan Tanaka · Visual Art, Collage &amp; Animation Portfolio (2020–2025)</p>
+<h1 class="title">Risk &amp; Validation</h1>
+<p class="subtitle lead">Quantitative Risk Modeling (1st Line) &amp; Model Risk Management (2nd Line)</p>
 </div>
 
 
@@ -178,111 +165,28 @@ document.addEventListener("DOMContentLoaded", function () {
 </header>
 
 
-<div class="art-intro-bar">
-<p><strong>Studio Practice:</strong> Drawing and making visual art since childhood—combining pencil and ink linework, mixed-media collage, digital illustration, and rough frame-by-frame animation to explore character studies, tactile analog-meets-digital textures, and everyday visual storytelling. <em>Click any piece below to inspect full-size.</em></p>
+<div class="risk-scope-strip">
+<p><span class="scope-pill scope-pill-primary">SR 11-7 / SR 26-2</span> <span class="scope-pill scope-pill-primary">OSFI Guideline E-23</span> <span class="scope-pill">PRA SS1/23 · EU AI Act</span> <span class="scope-pill">Python · R · SQL · pytest · Quarto</span></p>
 </div>
-<div class="art-filter-bar" role="group" aria-label="Filter artistic projects by medium">
-  <button type="button" class="art-filter-pill active" data-filter="all">All</button>
-  <button type="button" class="art-filter-pill" data-filter="sketch">Sketch &amp; Illustration</button>
-  <button type="button" class="art-filter-pill" data-filter="collage">Collage</button>
-  <button type="button" class="art-filter-pill" data-filter="animation">Animation</button>
-</div>
-<div class="art-grid">
-<div class="art-card" data-category="sketch">
-<p><a href="images/art/girl_on_the_beach_2025.jpg" class="lightbox" data-gallery="gallery" data-glightbox="description: .lightbox-desc-1;"><img src="images/art/girl_on_the_beach_2025.jpg" class="art-thumb img-fluid" alt="Girl on the Beach (Sketch), 2025"></a></p>
-<div class="art-card-meta">
-<p><strong>Girl on the Beach</strong><br>
-<span class="art-meta-sub">Sketch · 2025</span></p>
-</div>
-</div>
-<div class="art-card" data-category="collage">
-<p><a href="images/art/mp3_vs_cd_2024.jpg" class="lightbox" data-gallery="gallery" data-glightbox="description: .lightbox-desc-2;"><img src="images/art/mp3_vs_cd_2024.jpg" class="art-thumb img-fluid" alt="MP3 vs CD (Collage and Illustration), 2024"></a></p>
-<div class="art-card-meta">
-<p><strong>MP3 vs CD</strong><br>
-<span class="art-meta-sub">Collage &amp; Illustration · 2024</span></p>
-</div>
-</div>
-<div class="art-card" data-category="collage">
-<p><a href="images/art/filia_2023.jpg" class="lightbox" data-gallery="gallery" data-glightbox="description: .lightbox-desc-3;"><img src="images/art/filia_2023.jpg" class="art-thumb img-fluid" alt="Filia (Photo and Illustration), 2023"></a></p>
-<div class="art-card-meta">
-<p><strong>Filia</strong><br>
-<span class="art-meta-sub">Photo &amp; Illustration · 2023</span></p>
-</div>
-</div>
-<div class="art-card" data-category="animation collage">
-<p><a href="images/art/dylan_keyboard_2022.gif" class="lightbox" data-gallery="gallery" data-glightbox="description: .lightbox-desc-4;"><img src="images/art/dylan_keyboard_2022.gif" class="art-thumb img-fluid" alt="Dylan Keyboard (Animation and Collage), 2022"></a></p>
-<div class="art-card-meta">
-<p><strong>Dylan Keyboard</strong><br>
-<span class="art-meta-sub">Animation &amp; Collage · 2022</span></p>
-</div>
-</div>
-<div class="art-card" data-category="sketch">
-<p><a href="images/art/wolf_tulpa_woman_1_2021.jpg" class="lightbox" data-gallery="gallery" data-glightbox="description: .lightbox-desc-5;"><img src="images/art/wolf_tulpa_woman_1_2021.jpg" class="art-thumb img-fluid" alt="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021"></a></p>
-<div class="art-card-meta">
-<p><strong>Wolf Tulpa Woman (Part 1)</strong><br>
-<span class="art-meta-sub">Sketch &amp; Illustration · 2021</span></p>
-</div>
-</div>
-<div class="art-card" data-category="sketch">
-<p><a href="images/art/wolf_tulpa_woman_2_2021.jpg" class="lightbox" data-gallery="gallery" data-glightbox="description: .lightbox-desc-6;"><img src="images/art/wolf_tulpa_woman_2_2021.jpg" class="art-thumb img-fluid" alt="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021"></a></p>
-<div class="art-card-meta">
-<p><strong>Wolf Tulpa Woman (Part 2)</strong><br>
-<span class="art-meta-sub">Sketch &amp; Illustration · 2021</span></p>
-</div>
-</div>
-</div>
-<section id="featured-animation" class="level3 art-featured-video" data-category="animation">
-<h3 class="anchored" data-anchor-id="featured-animation">Featured Animation</h3>
-<div class="art-video-wrapper">
-<iframe src="https://www.youtube.com/embed/VFMaqoUMZHM" title="Tangarine (Rough Animation), 2020" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
-</iframe>
-</div>
-<p class="art-caption">
-<strong>Tangarine</strong> — Rough Animation · 2020
-</p>
+<hr>
+<section id="background-technical-scope" class="level3">
+<h3 class="anchored" data-anchor-id="background-technical-scope">Background &amp; Technical Scope</h3>
+<ul>
+<li><strong>Academic Pedigree:</strong> Master of Data Science (MDS), University of British Columbia (Expected June 2027); B.B.A. in Economics, Temple University.</li>
+<li><strong>Industry Experience:</strong> Portfolio &amp; Programs Analyst at <strong>Kenvue</strong> (executive KPI synthesis, DAX capacity modeling); Operations Trade Support at <strong>Janney Montgomery Scott</strong> (Bloomberg anomaly root-cause, FINRA TRACE regulatory audits, multi-party reconciliations).</li>
+<li><strong>Validation Focus:</strong> Independent challenger benchmarking, probability calibration, PSI/CSI drift monitoring, stress testing, and formal Matters Requiring Attention (MRA) governance documentation.</li>
+</ul>
+<hr>
 </section>
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const buttons = document.querySelectorAll(".art-filter-pill");
-  const cards = document.querySelectorAll(".art-card, .art-featured-video");
-
-  buttons.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      const selected = btn.getAttribute("data-filter");
-      buttons.forEach(function (b) { b.classList.remove("active"); });
-      btn.classList.add("active");
-
-      cards.forEach(function (card) {
-        const cats = (card.getAttribute("data-category") || "").split(/\s+/);
-        const show = selected === "all" || cats.includes(selected);
-        card.style.display = show ? "" : "none";
-      });
-    });
-  });
-});
-</script>
+<section id="flagship-validation-dossiers-notes" class="level3">
+<h3 class="anchored" data-anchor-id="flagship-validation-dossiers-notes">Flagship Validation Dossiers &amp; Notes</h3>
+<div class="risk-status-card">
+<p><strong>Currently in Development</strong></p>
+<p>Model validation dossiers (Champion vs.&nbsp;Challenger credit/risk audits, <code>pytest</code> boundary-invariant suites, and SR 26-2 / OSFI E-23 validation reports) and short-form MRM governance notes are being built during my UBC MDS coursework and will be published here soon.</p>
+</div>
 
 
-<div class="hidden" aria-hidden="true">
-<div class="glightbox-desc lightbox-desc-1">
-<p>Girl on the Beach (Sketch), 2025</p>
-</div>
-<div class="glightbox-desc lightbox-desc-2">
-<p>MP3 vs CD (Collage and Illustration), 2024</p>
-</div>
-<div class="glightbox-desc lightbox-desc-3">
-<p>Filia (Photo and Illustration), 2023</p>
-</div>
-<div class="glightbox-desc lightbox-desc-4">
-<p>Dylan Keyboard (Animation and Collage), 2022</p>
-</div>
-<div class="glightbox-desc lightbox-desc-5">
-<p>Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021</p>
-</div>
-<div class="glightbox-desc lightbox-desc-6">
-<p>Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021</p>
-</div>
-</div>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -686,38 +590,6 @@ document.addEventListener("DOMContentLoaded", function () {
   });
   </script>
 </div> <!-- /content -->
-<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
-(function() {
-  let previousOnload = window.onload;
-  window.onload = () => {
-    if (previousOnload) {
-      previousOnload();
-    }
-    lightboxQuarto.on('slide_before_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      const href = trigger.getAttribute('href');
-      if (href !== null) {
-        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
-        if (imgEl !== null) {
-          const srcAttr = imgEl.getAttribute("src");
-          if (srcAttr && srcAttr.startsWith("data:")) {
-            slideConfig.href = srcAttr;
-          }
-        }
-      } 
-    });
-  
-    lightboxQuarto.on('slide_after_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(slideNode);
-      }
-    });
-  
-  };
-  
-})();
-          </script>
 
 
 

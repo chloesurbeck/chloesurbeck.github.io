@@ -1,44 +1,9 @@
 ---
-pagetitle: "Welcome!"
+pagetitle: "about"
 title-prefix: ""
 page-layout: full
 toc: false
 body-classes: home-about
-format:
-  html:
-    include-in-header:
-      text: |
-        <script>
-        (() => {
-          const greetings = {
-            en: "Welcome!",
-            es: "¡Bienvenidos!",
-            fr: "Bienvenue !",
-            nl: "Welkom!",
-            de: "Willkommen!",
-            pt: "Boas-vindas!",
-            it: "Benvenuti!",
-            vi: "Chào mừng!",
-            ja: "ようこそ！",
-            ko: "환영합니다!",
-            "zh-tw": "歡迎！",
-            "zh-hk": "歡迎！",
-            zh: "欢迎！",
-            ar: "أهلاً وسهلاً!",
-            hi: "स्वागत है!"
-          };
-          const prefs = navigator.languages?.length ? navigator.languages : [navigator.language || "en"];
-          for (const raw of prefs) {
-            const tag = raw.toLowerCase();
-            const base = tag.split("-")[0];
-            const match = greetings[tag] || greetings[base];
-            if (match) {
-              document.title = match;
-              break;
-            }
-          }
-        })();
-        </script>
 ---
 
 :::: {.about-hero-row}
@@ -65,6 +30,7 @@ Chloe (**she/her**) is a data scientist, quantitative analyst, and long-time vis
 
 ```{=html}
 <div class="split-social-row">
+  <a href="cv/" class="split-social-btn"><i class="bi bi-file-earmark-text-fill"></i> CV</a>
   <a href="https://www.linkedin.com/in/chloesurbeck/" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
   <a href="https://github.com/chloesurbeck" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
 </div>
@@ -72,13 +38,19 @@ Chloe (**she/her**) is a data scientist, quantitative analyst, and long-time vis
 :::
 
 ::: {.split-panel-body}
-I'm pursuing an **MS in Data Science** from the University of British Columbia and hold a **BBA in Economics** from Temple University. My professional experience spans front-line securities trade controls as well as executive BI and threshold visualization. Combining strict data governance with clear visual diagnostics is what drives my focus on **credit & tail-risk modeling** and **independent model validation (MRM)**.
+I'm pursuing an **MS in Data Science** from the University of British Columbia and hold a **BBA in Economics** from Temple University.
+
+My professional experience spans front-line securities trade controls as well as executive BI and threshold visualization.
+
+Combining strict data governance with clear visual diagnostics is what drives my focus on **credit & tail-risk modeling** and **independent model validation (MRM)**.
 :::
 
 ::: {.split-panel-footer}
 Model validation reports, governance notes, and audited risk repositories.
 
-[Risk & Validation](risk-validation.qmd){.home-cta-btn}
+```{=html}
+<a href="risk-validation/" class="home-cta-btn">Professional Projects</a>
+```
 :::
 :::
 
@@ -95,13 +67,19 @@ Model validation reports, governance notes, and audited risk repositories.
 :::
 
 ::: {.split-panel-body}
-I publish visual art and rough animation as **Phuong Lan Tanaka**, drawing from **nostalgic media**, **zine textures**, and **offbeat humor**. My studio practice spans loose sketchbook linework, halftone photo-collage, and frame-by-frame motion. Dropping stylized characters into tactile, slightly surreal everyday scenes is how I explore **visual storytelling** and **playful contrast**.
+I publish visual art and rough animation as **Phuong Lan Tanaka**, drawing from **nostalgic media**, **zine textures**, and **offbeat humor**.
+
+My studio practice spans loose sketchbook linework, halftone photo-collage, and frame-by-frame motion.
+
+Dropping stylized characters into tactile, slightly surreal everyday scenes is how I explore **visual storytelling** and **playful contrast**.
 :::
 
 ::: {.split-panel-footer}
 Selected sketches, collages, and rough animations (2020–2025).
 
-[Artistic Projects](artistic-projects.qmd){.home-cta-btn}
+```{=html}
+<a href="artistic-projects/" class="home-cta-btn">Artistic Projects</a>
+```
 :::
 :::
 

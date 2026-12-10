@@ -22,7 +22,7 @@ lightbox: true
 :::: {.art-grid}
 
 ::: {.art-card data-category="sketch"}
-![](images/art/girl_on_the_beach_2025.jpg){.art-thumb group="gallery" description="Girl on the Beach (Sketch), 2025" alt="Girl on the Beach (Sketch), 2025"}
+![](../images/art/girl_on_the_beach_2025.jpg){.art-thumb group="gallery" description="Girl on the Beach (Sketch), 2025" alt="Girl on the Beach (Sketch), 2025"}
 
 ::: {.art-card-meta}
 **Girl on the Beach**  
@@ -31,7 +31,7 @@ lightbox: true
 :::
 
 ::: {.art-card data-category="collage"}
-![](images/art/mp3_vs_cd_2024.jpg){.art-thumb group="gallery" description="MP3 vs CD (Collage and Illustration), 2024" alt="MP3 vs CD (Collage and Illustration), 2024"}
+![](../images/art/mp3_vs_cd_2024.jpg){.art-thumb group="gallery" description="MP3 vs CD (Collage and Illustration), 2024" alt="MP3 vs CD (Collage and Illustration), 2024"}
 
 ::: {.art-card-meta}
 **MP3 vs CD**  
@@ -40,7 +40,7 @@ lightbox: true
 :::
 
 ::: {.art-card data-category="collage"}
-![](images/art/filia_2023.jpg){.art-thumb group="gallery" description="Filia (Photo and Illustration), 2023" alt="Filia (Photo and Illustration), 2023"}
+![](../images/art/filia_2023.jpg){.art-thumb group="gallery" description="Filia (Photo and Illustration), 2023" alt="Filia (Photo and Illustration), 2023"}
 
 ::: {.art-card-meta}
 **Filia**  
@@ -49,7 +49,7 @@ lightbox: true
 :::
 
 ::: {.art-card data-category="animation collage"}
-![](images/art/dylan_keyboard_2022.gif){.art-thumb group="gallery" description="Dylan Keyboard (Animation and Collage), 2022" alt="Dylan Keyboard (Animation and Collage), 2022"}
+![](../images/art/dylan_keyboard_2022.gif){.art-thumb group="gallery" description="Dylan Keyboard (Animation and Collage), 2022" alt="Dylan Keyboard (Animation and Collage), 2022"}
 
 ::: {.art-card-meta}
 **Dylan Keyboard**  
@@ -58,7 +58,7 @@ lightbox: true
 :::
 
 ::: {.art-card data-category="sketch"}
-![](images/art/wolf_tulpa_woman_1_2021.jpg){.art-thumb group="gallery" description="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021" alt="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021"}
+![](../images/art/wolf_tulpa_woman_1_2021.jpg){.art-thumb group="gallery" description="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021" alt="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021"}
 
 ::: {.art-card-meta}
 **Wolf Tulpa Woman (Part 1)**  
@@ -67,7 +67,7 @@ lightbox: true
 :::
 
 ::: {.art-card data-category="sketch"}
-![](images/art/wolf_tulpa_woman_2_2021.jpg){.art-thumb group="gallery" description="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021" alt="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021"}
+![](../images/art/wolf_tulpa_woman_2_2021.jpg){.art-thumb group="gallery" description="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021" alt="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021"}
 
 ::: {.art-card-meta}
 **Wolf Tulpa Woman (Part 2)**  
