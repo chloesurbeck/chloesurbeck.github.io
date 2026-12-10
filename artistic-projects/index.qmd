@@ -2,112 +2,290 @@
 title: "Artistic Projects"
 pagetitle: "Artistic Projects"
 title-prefix: ""
-subtitle: "Phuong Lan Tanaka · Visual Art, Collage & Animation Portfolio (2020–2025)"
+subtitle: "Completed Mixed-Medium Illustrations and Animatics & Process Sketches and Storyboards"
 page-layout: full
 toc: false
-lightbox: true
 ---
 
 :::: {.art-intro-bar}
-**Studio Practice:** Drawing and making visual art since childhood—combining pencil and ink linework, mixed-media collage, digital illustration, and rough frame-by-frame animation to explore character studies, tactile analog-meets-digital textures, and everyday visual storytelling. *Click any piece below to inspect full-size.*
+Most of what lives here starts in margins, transit notebooks, or scrap folders—quick observational gesture studies, overheard fragments, and rough timing thumbnails captured before an idea gets over-polished.
+
+From there, pieces either stay deliberately raw as process sketches and storyboards or get built up across physical and digital layers: scanning ink and pencil drafts, cutting in found paper and photographic ephemera, and testing rhythm through rough animatics. Collecting finished work alongside works-in-progress keeps the full arc visible—from the first loose line that caught a mood to the final composition.
 ::::
 
 ```{=html}
-<div class="art-filter-bar" role="group" aria-label="Filter artistic projects by medium">
-  <button type="button" class="art-filter-pill active" data-filter="all">All</button>
-  <button type="button" class="art-filter-pill" data-filter="sketch">Sketch &amp; Illustration</button>
-  <button type="button" class="art-filter-pill" data-filter="collage">Collage</button>
-  <button type="button" class="art-filter-pill" data-filter="animation">Animation</button>
+<div class="art-collage-wall" aria-label="Mixed-medium illustrations, animatics, and process sketches">
+
+  <!-- Column 1 Top: Portrait (834x1011) -->
+  <a href="../images/art/girl_on_the_beach_2025.jpg"
+     class="art-tile"
+     data-type="image"
+     data-title="Girl on the Beach"
+     data-meta="Sketch · 2025"
+     data-substack-url="">
+    <img src="../images/art/girl_on_the_beach_2025.jpg"
+         width="834"
+         height="1011"
+         alt="Girl on the Beach (Sketch), 2025"
+         decoding="async">
+    <span class="art-hover-overlay">
+      <span class="art-overlay-title">Girl on the Beach</span>
+      <span class="art-overlay-meta">Sketch · 2025</span>
+      <span class="art-overlay-substack" hidden>Read on Substack &#8599;</span>
+    </span>
+  </a>
+
+  <!-- Column 1 Bottom: Landscape (1280x889) -->
+  <a href="../images/art/filia_2023.jpg"
+     class="art-tile"
+     data-type="image"
+     data-title="Filia"
+     data-meta="Photo &amp; Illustration · 2023"
+     data-substack-url="">
+    <img src="../images/art/filia_2023.jpg"
+         width="1280"
+         height="889"
+         alt="Filia (Photo and Illustration), 2023"
+         loading="lazy"
+         decoding="async">
+    <span class="art-hover-overlay">
+      <span class="art-overlay-title">Filia</span>
+      <span class="art-overlay-meta">Photo &amp; Illustration · 2023</span>
+      <span class="art-overlay-substack" hidden>Read on Substack &#8599;</span>
+    </span>
+  </a>
+
+  <!-- Column 2 Top: 2-Panel Stacked Diptych (1280x624 + 1280x639) -->
+  <a href="../images/art/wolf_tulpa_woman_1_2021.jpg"
+     class="art-tile art-tile-diptych"
+     data-type="diptych"
+     data-src-2="../images/art/wolf_tulpa_woman_2_2021.jpg"
+     data-title="Wolf Tulpa Woman"
+     data-meta="Sketch &amp; Illustration · 2021"
+     data-substack-url="">
+    <span class="art-diptych-stack">
+      <img src="../images/art/wolf_tulpa_woman_1_2021.jpg"
+           width="1280"
+           height="624"
+           alt="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021"
+           decoding="async">
+      <img src="../images/art/wolf_tulpa_woman_2_2021.jpg"
+           width="1280"
+           height="639"
+           alt="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021"
+           decoding="async">
+    </span>
+    <span class="art-hover-overlay">
+      <span class="art-overlay-title">Wolf Tulpa Woman</span>
+      <span class="art-overlay-meta">Sketch &amp; Illustration · 2021</span>
+      <span class="art-overlay-substack" hidden>Read on Substack &#8599;</span>
+    </span>
+  </a>
+
+  <!-- Column 2 Bottom: Portrait Animated GIF (1007x1344) -->
+  <a href="../images/art/dylan_keyboard_2022.gif"
+     class="art-tile"
+     data-type="image"
+     data-title="Dylan Keyboard"
+     data-meta="Animation &amp; Collage · 2022"
+     data-substack-url="">
+    <img src="../images/art/dylan_keyboard_2022.gif"
+         width="1007"
+         height="1344"
+         alt="Dylan Keyboard (Animation and Collage), 2022"
+         loading="lazy"
+         decoding="async">
+    <span class="art-hover-overlay">
+      <span class="art-overlay-title">Dylan Keyboard</span>
+      <span class="art-overlay-meta">Animation &amp; Collage · 2022</span>
+      <span class="art-overlay-substack" hidden>Read on Substack &#8599;</span>
+    </span>
+  </a>
+
+  <!-- Column 3 Top: Portrait (744x1011) -->
+  <a href="../images/art/mp3_vs_cd_2024.jpg"
+     class="art-tile"
+     data-type="image"
+     data-title="MP3 vs CD"
+     data-meta="Collage &amp; Illustration · 2024"
+     data-substack-url="">
+    <img src="../images/art/mp3_vs_cd_2024.jpg"
+         width="744"
+         height="1011"
+         alt="MP3 vs CD (Collage and Illustration), 2024"
+         decoding="async">
+    <span class="art-hover-overlay">
+      <span class="art-overlay-title">MP3 vs CD</span>
+      <span class="art-overlay-meta">Collage &amp; Illustration · 2024</span>
+      <span class="art-overlay-substack" hidden>Read on Substack &#8599;</span>
+    </span>
+  </a>
+
+  <!-- Column 3 Bottom: 16:9 Rough Animation Video Tile -->
+  <a href="https://www.youtube.com/watch?v=VFMaqoUMZHM"
+     class="art-tile art-tile-video"
+     data-type="video"
+     data-embed="https://www.youtube.com/embed/VFMaqoUMZHM?autoplay=1&rel=0"
+     data-title="Tangarine"
+     data-meta="Rough Animation · 2020"
+     data-substack-url="">
+    <img src="https://i.ytimg.com/vi/VFMaqoUMZHM/hqdefault.jpg"
+         width="480"
+         height="270"
+         class="art-video-thumb"
+         alt="Tangarine (Rough Animation), 2020"
+         loading="lazy"
+         decoding="async">
+    <span class="art-video-badge" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+    <span class="art-hover-overlay">
+      <span class="art-overlay-title">Tangarine</span>
+      <span class="art-overlay-meta">Rough Animation · 2020</span>
+      <span class="art-overlay-substack" hidden>Read on Substack &#8599;</span>
+    </span>
+  </a>
+
 </div>
-```
 
-:::: {.art-grid}
+<dialog class="art-lightbox-dialog" id="art-lightbox-dialog" aria-label="Expanded artwork viewer">
+  <div class="art-lightbox-inner">
+    <button type="button" class="art-lightbox-close" id="art-lightbox-close" aria-label="Close expanded view">
+      <i class="bi bi-x-lg" aria-hidden="true"></i>
+    </button>
+    <button type="button" class="art-lightbox-nav art-lightbox-prev" id="art-lightbox-prev" aria-label="Previous piece">
+      <i class="bi bi-chevron-left" aria-hidden="true"></i>
+    </button>
+    <div class="art-lightbox-stage" id="art-lightbox-stage"></div>
+    <button type="button" class="art-lightbox-nav art-lightbox-next" id="art-lightbox-next" aria-label="Next piece">
+      <i class="bi bi-chevron-right" aria-hidden="true"></i>
+    </button>
+    <div class="art-lightbox-caption" id="art-lightbox-caption">
+      <strong class="art-lightbox-title" id="art-lightbox-title"></strong>
+      <span class="art-lightbox-meta" id="art-lightbox-meta"></span>
+    </div>
+  </div>
+</dialog>
 
-::: {.art-card data-category="sketch"}
-![](../images/art/girl_on_the_beach_2025.jpg){.art-thumb group="gallery" description="Girl on the Beach (Sketch), 2025" alt="Girl on the Beach (Sketch), 2025"}
-
-::: {.art-card-meta}
-**Girl on the Beach**  
-<span class="art-meta-sub">Sketch · 2025</span>
-:::
-:::
-
-::: {.art-card data-category="collage"}
-![](../images/art/mp3_vs_cd_2024.jpg){.art-thumb group="gallery" description="MP3 vs CD (Collage and Illustration), 2024" alt="MP3 vs CD (Collage and Illustration), 2024"}
-
-::: {.art-card-meta}
-**MP3 vs CD**  
-<span class="art-meta-sub">Collage &amp; Illustration · 2024</span>
-:::
-:::
-
-::: {.art-card data-category="collage"}
-![](../images/art/filia_2023.jpg){.art-thumb group="gallery" description="Filia (Photo and Illustration), 2023" alt="Filia (Photo and Illustration), 2023"}
-
-::: {.art-card-meta}
-**Filia**  
-<span class="art-meta-sub">Photo &amp; Illustration · 2023</span>
-:::
-:::
-
-::: {.art-card data-category="animation collage"}
-![](../images/art/dylan_keyboard_2022.gif){.art-thumb group="gallery" description="Dylan Keyboard (Animation and Collage), 2022" alt="Dylan Keyboard (Animation and Collage), 2022"}
-
-::: {.art-card-meta}
-**Dylan Keyboard**  
-<span class="art-meta-sub">Animation &amp; Collage · 2022</span>
-:::
-:::
-
-::: {.art-card data-category="sketch"}
-![](../images/art/wolf_tulpa_woman_1_2021.jpg){.art-thumb group="gallery" description="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021" alt="Wolf Tulpa Woman Part 1 (Sketch and Illustration), 2021"}
-
-::: {.art-card-meta}
-**Wolf Tulpa Woman (Part 1)**  
-<span class="art-meta-sub">Sketch &amp; Illustration · 2021</span>
-:::
-:::
-
-::: {.art-card data-category="sketch"}
-![](../images/art/wolf_tulpa_woman_2_2021.jpg){.art-thumb group="gallery" description="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021" alt="Wolf Tulpa Woman Part 2 (Sketch and Illustration), 2021"}
-
-::: {.art-card-meta}
-**Wolf Tulpa Woman (Part 2)**  
-<span class="art-meta-sub">Sketch &amp; Illustration · 2021</span>
-:::
-:::
-
-::::
-
-::: {.art-featured-video data-category="animation"}
-### Featured Animation
-
-<div class="art-video-wrapper">
-<iframe src="https://www.youtube.com/embed/VFMaqoUMZHM" title="Tangarine (Rough Animation), 2020" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-
-<p class="art-caption"><strong>Tangarine</strong> — Rough Animation · 2020</p>
-:::
-
-```{=html}
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-  const buttons = document.querySelectorAll(".art-filter-pill");
-  const cards = document.querySelectorAll(".art-card, .art-featured-video");
+  const allTiles = Array.from(document.querySelectorAll(".art-tile"));
+  const dialog = document.getElementById("art-lightbox-dialog");
+  const stage = document.getElementById("art-lightbox-stage");
+  const titleEl = document.getElementById("art-lightbox-title");
+  const metaEl = document.getElementById("art-lightbox-meta");
+  const closeBtn = document.getElementById("art-lightbox-close");
+  const prevBtn = document.getElementById("art-lightbox-prev");
+  const nextBtn = document.getElementById("art-lightbox-next");
 
-  buttons.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      const selected = btn.getAttribute("data-filter");
-      buttons.forEach(function (b) { b.classList.remove("active"); });
-      btn.classList.add("active");
+  const modalTiles = [];
 
-      cards.forEach(function (card) {
-        const cats = (card.getAttribute("data-category") || "").split(/\s+/);
-        const show = selected === "all" || cats.includes(selected);
-        card.style.display = show ? "" : "none";
-      });
+  allTiles.forEach(function (tile) {
+    const substack = (tile.getAttribute("data-substack-url") || "").trim();
+    if (substack) {
+      tile.setAttribute("href", substack);
+      tile.setAttribute("target", "_blank");
+      tile.setAttribute("rel", "noopener");
+      tile.classList.add("has-substack");
+      const badge = tile.querySelector(".art-overlay-substack");
+      if (badge) badge.hidden = false;
+    } else {
+      modalTiles.push(tile);
+    }
+  });
+
+  let activeIndex = -1;
+
+  function clearStage() {
+    stage.innerHTML = "";
+  }
+
+  function renderSlide(index) {
+    if (!modalTiles.length) return;
+    activeIndex = (index + modalTiles.length) % modalTiles.length;
+    const tile = modalTiles[activeIndex];
+    const type = tile.getAttribute("data-type") || "image";
+    const title = tile.getAttribute("data-title") || "";
+    const meta = tile.getAttribute("data-meta") || "";
+
+    clearStage();
+    titleEl.textContent = title;
+    metaEl.textContent = meta;
+
+    if (type === "video") {
+      const wrap = document.createElement("div");
+      wrap.className = "art-lightbox-video-wrap";
+      const iframe = document.createElement("iframe");
+      iframe.src = tile.getAttribute("data-embed") || "";
+      iframe.title = title ? title + " (" + meta + ")" : "Animation video";
+      iframe.setAttribute("frameborder", "0");
+      iframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture");
+      iframe.setAttribute("allowfullscreen", "");
+      wrap.appendChild(iframe);
+      stage.appendChild(wrap);
+    } else if (type === "diptych") {
+      const stack = document.createElement("div");
+      stack.className = "art-lightbox-diptych";
+      const img1 = document.createElement("img");
+      img1.src = tile.getAttribute("href") || "";
+      img1.alt = title + " Part 1";
+      const img2 = document.createElement("img");
+      img2.src = tile.getAttribute("data-src-2") || "";
+      img2.alt = title + " Part 2";
+      stack.appendChild(img1);
+      stack.appendChild(img2);
+      stage.appendChild(stack);
+    } else {
+      const img = document.createElement("img");
+      img.className = "art-lightbox-img";
+      img.src = tile.getAttribute("href") || "";
+      img.alt = title ? title + " (" + meta + ")" : "Expanded artwork";
+      stage.appendChild(img);
+    }
+  }
+
+  modalTiles.forEach(function (tile, idx) {
+    tile.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (!dialog) return;
+      renderSlide(idx);
+      if (typeof dialog.showModal === "function") {
+        dialog.showModal();
+      } else {
+        dialog.setAttribute("open", "");
+      }
     });
   });
+
+  function closeModal() {
+    if (!dialog) return;
+    clearStage();
+    if (typeof dialog.close === "function") {
+      dialog.close();
+    } else {
+      dialog.removeAttribute("open");
+    }
+  }
+
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
+  if (prevBtn) prevBtn.addEventListener("click", function () { renderSlide(activeIndex - 1); });
+  if (nextBtn) nextBtn.addEventListener("click", function () { renderSlide(activeIndex + 1); });
+
+  if (dialog) {
+    dialog.addEventListener("close", clearStage);
+    dialog.addEventListener("click", function (e) {
+      if (e.target === dialog || e.target === stage) {
+        closeModal();
+      }
+    });
+    dialog.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        renderSlide(activeIndex - 1);
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        renderSlide(activeIndex + 1);
+      }
+    });
+  }
 });
 </script>
 ```
