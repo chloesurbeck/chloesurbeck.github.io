@@ -269,6 +269,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (dialog) {
     dialog.addEventListener("close", clearStage);
+    dialog.addEventListener("wheel", function (e) { e.preventDefault(); }, { passive: false });
+    dialog.addEventListener("touchmove", function (e) { e.preventDefault(); }, { passive: false });
     dialog.addEventListener("click", function (e) {
       if (e.target === dialog || e.target === stage) {
         closeModal();

@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Quantitative data scientist and visual artist in Vancouver focused on credit and tail-risk modeling, independent model validation (MRM) and mixed-medium illustration.">
 
 <title>Welcome!</title>
 <style>
@@ -36,7 +37,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
@@ -138,15 +138,18 @@ ul.task-list li input[type="checkbox"] {
       .replace(/\/index\.html$/i, "")
       .replace(/^\/+|\/+$/g, "")
       .toLowerCase();
+    if (normPath === "") return "home";
     const slug = normPath.split("/").pop() || "";
     if (slug === "risk-validation") return "professional";
     if (slug === "artistic-projects") return "artistic";
     if (slug === "cv") return "cv";
-    return "home";
+    return null;
   };
 
   const applyLocalizedTitle = () => {
-    const dict = titles[resolvePageKey()] || titles.home;
+    const key = resolvePageKey();
+    if (!key) return;
+    const dict = titles[key];
     const rawPrimary = (navigator.languages && navigator.languages.length)
       ? navigator.languages[0]
       : (navigator.language || "en");
@@ -168,9 +171,12 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Welcome!">
-<meta property="og:image" content="images/chloe_inside_edition.png">
+<meta property="og:description" content="Quantitative data scientist and visual artist in Vancouver focused on credit and tail-risk modeling, independent model validation (MRM) and mixed-medium illustration.">
+<meta property="og:image" content="https://phuonglantanaka.com/images/chloe_inside_edition.png">
 <meta property="og:site_name" content="PHUONG LAN TANAKA">
 <meta property="og:image:alt" content="Chloe Inside Edition brain-cutaway illustration">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:width" content="768">
 </head>
 
 <body class="home-about quarto-light">
@@ -245,18 +251,49 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const toggle = document.getElementById("sidebar-mobile-toggle");
   const collapsible = document.getElementById("sidebar-collapsible");
+  const sidebar = document.getElementById("site-sidebar");
+
+  function closeMobileMenu() {
+    if (!collapsible || !toggle) return;
+    if (collapsible.classList.contains("is-open")) {
+      collapsible.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+    }
+  }
+
   if (toggle && collapsible) {
     toggle.addEventListener("click", function () {
       const open = collapsible.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", String(open));
     });
+
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && collapsible.classList.contains("is-open")) {
-        collapsible.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
+        closeMobileMenu();
         toggle.focus();
       }
     });
+
+    document.addEventListener("click", function (e) {
+      if (
+        collapsible.classList.contains("is-open") &&
+        sidebar &&
+        !sidebar.contains(e.target)
+      ) {
+        closeMobileMenu();
+      }
+    });
+
+    collapsible.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", closeMobileMenu);
+    });
+
+    const desktopMq = window.matchMedia("(min-width: 992px)");
+    if (typeof desktopMq.addEventListener === "function") {
+      desktopMq.addEventListener("change", function (e) {
+        if (e.matches) closeMobileMenu();
+      });
+    }
   }
 });
 </script>
@@ -266,20 +303,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <div class="about-hero-row">
 <section id="hi-im-chloe-sheher" class="level3 about-bio-col">
-<h3 class="anchored" data-anchor-id="hi-im-chloe-sheher">Hi, I’m Chloe (she/her)</h3>
+<h3 data-anchor-id="hi-im-chloe-sheher">Hi, I’m Chloe (she/her)</h3>
 <p>I’m a Philadelphia-born, Vancouver-based quantitative data scientist and visual artist interested in making sense of complicated worlds and translating them clearly, grounded in human context.</p>
 <p>Instead of siloing these interests, I let them build on one another—both train me to slow down and notice structure, proportion and the details beneath surface assumptions.</p>
 <p>An artist’s eye draws me toward clear, intuitive diagnostics people can genuinely see and trust, while an analyst’s rigor gives my creative work structure and intention.</p>
 </section>
 <div class="about-illustration-col">
-<p><img src="images/chloe_inside_edition.png" class="about-hero-illustration img-fluid" alt="Chloe Inside Edition brain-cutaway illustration"></p>
+<p><img src="images/chloe_inside_edition.png" class="about-hero-illustration" alt="Chloe Inside Edition brain-cutaway illustration" width="768" height="1024"></p>
 </div>
 </div>
 <hr>
 <div class="dual-split-grid">
 <div class="split-panel">
 <section id="professional-snapshot" class="level3 split-panel-header">
-<h3 class="anchored" data-anchor-id="professional-snapshot">Professional Snapshot</h3>
+<h3 data-anchor-id="professional-snapshot">Professional Snapshot</h3>
 <div class="split-social-row">
   <a href="cv/" class="split-social-btn"><i class="bi bi-file-earmark-text-fill"></i> CV</a>
   <a href="https://www.linkedin.com/in/chloesurbeck/" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
@@ -298,7 +335,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </div>
 <div class="split-panel">
 <section id="artistic-history" class="level3 split-panel-header">
-<h3 class="anchored" data-anchor-id="artistic-history">Artistic History</h3>
+<h3 data-anchor-id="artistic-history">Artistic History</h3>
 <div class="split-social-row">
   <a href="https://www.x.com/phuonglantanaka" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i> X</a>
   <a href="https://www.youtube.com/@phuonglantanaka" class="split-social-btn" target="_blank" rel="noopener"><i class="bi bi-youtube"></i> YouTube</a>
@@ -321,13 +358,6 @@ document.addEventListener("DOMContentLoaded", function () {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -392,7 +422,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/phuonglantanaka\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

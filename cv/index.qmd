@@ -18,6 +18,7 @@ body-classes: cv-page
 <nav class="cv-jump-bar" aria-label="Jump to CV section">
   <a href="#education" class="cv-jump-pill">Education</a>
   <a href="#professional-experience" class="cv-jump-pill">Professional Experience</a>
+  <a href="#research-experience" class="cv-jump-pill">Research Experience</a>
   <a href="#data-science-projects" class="cv-jump-pill">Data Science Projects</a>
   <a href="#econometrics-projects" class="cv-jump-pill">Econometrics Projects</a>
   <a href="#service-leadership" class="cv-jump-pill">Service &amp; Leadership</a>
@@ -113,6 +114,28 @@ body-classes: cv-page
 - Coordinated a **six-member intern team** to execute regional new and gently used clothing drives, deploying community donation boxes in partnership with **Purple Heart**.
 :::
 
+## Research Experience {#research-experience}
+
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Temple University</strong> · <span class="cv-item-role">Economics Independent Study</span></div>
+  <div class="cv-item-meta">Jan 2024 – May 2024 · Philadelphia, PA</div>
+</div>
+
+- Built a reproducible **STATA** microdata preparation pipeline for the National Education Longitudinal Study of 1988 (`NELS:88`), pruning extraneous survey variables, diagnosing extreme-value outliers and deduplicating multi-wave respondent records.
+- Executed independent-variable multicollinearity diagnostics and estimated a **two-step Heckman selection model** to correct for non-random labor-force and longitudinal survey attrition bias.
+:::
+
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>University of Florida</strong> · <span class="cv-item-role">Research Assistant</span></div>
+  <div class="cv-item-meta">Jan 2022 – Jul 2022 · Remote</div>
+</div>
+
+- Classified and coded **10,000+ photographs and images** into structured background categories, assembling standardized datasets to support doctoral dissertation research on age discrimination.
+- Screened and categorized academic literature for target keywords, empirical data and age-discrimination indicators to eliminate corpus redundancy and streamline downstream dissertation analysis.
+:::
+
 ## Data Science Projects {#data-science-projects}
 
 *Under construction.*
@@ -127,16 +150,6 @@ body-classes: cv-page
 
 - Formulated a microeconomic expected-utility model evaluating how adolescent athletic participation and self-esteem operate as non-cognitive human capital inputs influencing long-run adult earnings trajectories.
 - Specified and interpreted multivariate and interaction-term linear regression hypothesis tests, demonstrating that while youth self-esteem and sports participation exhibited statistically significant positive income effects ($p < 0.05$), their practical economic magnitude on adult wages was negligible.
-:::
-
-::: {.cv-item}
-<div class="cv-item-header">
-  <div class="cv-item-title"><strong>Economics Independent Study</strong></div>
-  <div class="cv-item-meta">Jan 2024 – May 2024</div>
-</div>
-
-- Built a reproducible **STATA** microdata preparation pipeline for the National Education Longitudinal Study of 1988 (`NELS:88`), pruning extraneous survey variables, diagnosing extreme-value outliers and deduplicating multi-wave respondent records.
-- Executed independent-variable multicollinearity diagnostics and estimated a **two-step Heckman selection model** to correct for non-random labor-force and longitudinal survey attrition bias.
 :::
 
 ::: {.cv-item}

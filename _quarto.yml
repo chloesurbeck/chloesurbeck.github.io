@@ -6,13 +6,15 @@ project:
     - "cv/index.qmd"
     - "risk-validation/index.qmd"
     - "artistic-projects/index.qmd"
+    - "404.qmd"
   resources:
     - CNAME
 
 website:
   title: "PHUONG LAN TANAKA"
+  site-url: https://phuonglantanaka.com
   favicon: images/favicon.jpg
-  image: images/chloe_inside_edition.png
+  image: /images/chloe_inside_edition.png
   open-graph: true
   search: false
   navbar: false
@@ -30,4 +32,5 @@ format:
       - _fonts.html
       - _tab-titles.html
     include-before-body: _sidebar.html
-    toc: true
+    toc: false
+    anchor-sections: false

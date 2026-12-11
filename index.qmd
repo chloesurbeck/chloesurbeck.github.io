@@ -1,6 +1,7 @@
 ---
 pagetitle: "Welcome!"
 title-prefix: ""
+description: "Quantitative data scientist and visual artist in Vancouver focused on credit and tail-risk modeling, independent model validation (MRM) and mixed-medium illustration."
 page-layout: full
 toc: false
 body-classes: home-about
@@ -19,7 +20,7 @@ An artist's eye draws me toward clear, intuitive diagnostics people can genuinel
 :::
 
 ::: {.about-illustration-col}
-![](images/chloe_inside_edition.png){.about-hero-illustration alt="Chloe Inside Edition brain-cutaway illustration"}
+![](images/chloe_inside_edition.png){.about-hero-illustration width="768" height="1024" alt="Chloe Inside Edition brain-cutaway illustration"}
 :::
 
 ::::

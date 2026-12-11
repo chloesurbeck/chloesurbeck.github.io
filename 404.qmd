@@ -1,0 +1,30 @@
+---
+title: "Page Not Found"
+pagetitle: "Page Not Found"
+title-prefix: ""
+subtitle: "404 · That link doesn't live here anymore"
+page-layout: full
+toc: false
+---
+
+```{=html}
+<script>
+(function () {
+  const path = window.location.pathname.replace(/\/+$/, "").toLowerCase();
+  const redirects = {
+    "/cv.html": "/cv/",
+    "/risk-validation.html": "/risk-validation/",
+    "/artistic-projects.html": "/artistic-projects/",
+    "/arts-and-draft.html": "/artistic-projects/",
+    "/arts-and-draft": "/artistic-projects/"
+  };
+  if (redirects[path]) {
+    window.location.replace(redirects[path] + window.location.search + window.location.hash);
+  }
+})();
+</script>
+```
+
+:::: {.risk-intro-bar}
+The page you requested may have moved to a clean folder URL or no longer exists. Head back to the [About page](/) or use the navigation menu to jump to [Risk & Validation](/risk-validation/), [Illustrations & Animations](/artistic-projects/) or the [Curriculum Vitae](/cv/).
+::::

@@ -36,7 +36,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -138,15 +137,18 @@ ul.task-list li input[type="checkbox"] {
       .replace(/\/index\.html$/i, "")
       .replace(/^\/+|\/+$/g, "")
       .toLowerCase();
+    if (normPath === "") return "home";
     const slug = normPath.split("/").pop() || "";
     if (slug === "risk-validation") return "professional";
     if (slug === "artistic-projects") return "artistic";
     if (slug === "cv") return "cv";
-    return "home";
+    return null;
   };
 
   const applyLocalizedTitle = () => {
-    const dict = titles[resolvePageKey()] || titles.home;
+    const key = resolvePageKey();
+    if (!key) return;
+    const dict = titles[key];
     const rawPrimary = (navigator.languages && navigator.languages.length)
       ? navigator.languages[0]
       : (navigator.language || "en");
@@ -198,8 +200,10 @@ window.Quarto = {
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Curriculum Vitae">
 <meta property="og:description" content="Academic, Professional &amp; Research History">
-<meta property="og:image" content="images/chloe_inside_edition.png">
+<meta property="og:image" content="https://phuonglantanaka.com/images/chloe_inside_edition.png">
 <meta property="og:site_name" content="PHUONG LAN TANAKA">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:width" content="768">
 </head>
 
 <body class="cv-page quarto-light">
@@ -274,18 +278,49 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const toggle = document.getElementById("sidebar-mobile-toggle");
   const collapsible = document.getElementById("sidebar-collapsible");
+  const sidebar = document.getElementById("site-sidebar");
+
+  function closeMobileMenu() {
+    if (!collapsible || !toggle) return;
+    if (collapsible.classList.contains("is-open")) {
+      collapsible.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+    }
+  }
+
   if (toggle && collapsible) {
     toggle.addEventListener("click", function () {
       const open = collapsible.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", String(open));
     });
+
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && collapsible.classList.contains("is-open")) {
-        collapsible.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
+        closeMobileMenu();
         toggle.focus();
       }
     });
+
+    document.addEventListener("click", function (e) {
+      if (
+        collapsible.classList.contains("is-open") &&
+        sidebar &&
+        !sidebar.contains(e.target)
+      ) {
+        closeMobileMenu();
+      }
+    });
+
+    collapsible.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", closeMobileMenu);
+    });
+
+    const desktopMq = window.matchMedia("(min-width: 992px)");
+    if (typeof desktopMq.addEventListener === "function") {
+      desktopMq.addEventListener("change", function (e) {
+        if (e.matches) closeMobileMenu();
+      });
+    }
   }
 });
 </script>
@@ -320,13 +355,14 @@ document.addEventListener("DOMContentLoaded", function () {
 <nav class="cv-jump-bar" aria-label="Jump to CV section">
   <a href="#education" class="cv-jump-pill">Education</a>
   <a href="#professional-experience" class="cv-jump-pill">Professional Experience</a>
+  <a href="#research-experience" class="cv-jump-pill">Research Experience</a>
   <a href="#data-science-projects" class="cv-jump-pill">Data Science Projects</a>
   <a href="#econometrics-projects" class="cv-jump-pill">Econometrics Projects</a>
   <a href="#service-leadership" class="cv-jump-pill">Service &amp; Leadership</a>
   <a href="#certifications-licensures" class="cv-jump-pill">Certifications &amp; Licensures</a>
 </nav>
 <section id="education" class="level2">
-<h2 class="anchored" data-anchor-id="education">Education</h2>
+<h2 data-anchor-id="education">Education</h2>
 <div class="cv-item">
 <div class="cv-item-header">
 <div class="cv-item-title">
@@ -359,7 +395,7 @@ May 2024 · Philadelphia, PA
 </div>
 </section>
 <section id="professional-experience" class="level2">
-<h2 class="anchored" data-anchor-id="professional-experience">Professional Experience</h2>
+<h2 data-anchor-id="professional-experience">Professional Experience</h2>
 <div class="cv-item">
 <div class="cv-item-header">
 <div class="cv-item-title">
@@ -446,12 +482,43 @@ May 2022 – Aug 2022 · Conshohocken, PA
 </ul>
 </div>
 </section>
+<section id="research-experience" class="level2">
+<h2 data-anchor-id="research-experience">Research Experience</h2>
+<div class="cv-item">
+<div class="cv-item-header">
+<div class="cv-item-title">
+<strong>Temple University</strong> · <span class="cv-item-role">Economics Independent Study</span>
+</div>
+<div class="cv-item-meta">
+Jan 2024 – May 2024 · Philadelphia, PA
+</div>
+</div>
+<ul>
+<li>Built a reproducible <strong>STATA</strong> microdata preparation pipeline for the National Education Longitudinal Study of 1988 (<code>NELS:88</code>), pruning extraneous survey variables, diagnosing extreme-value outliers and deduplicating multi-wave respondent records.</li>
+<li>Executed independent-variable multicollinearity diagnostics and estimated a <strong>two-step Heckman selection model</strong> to correct for non-random labor-force and longitudinal survey attrition bias.</li>
+</ul>
+</div>
+<div class="cv-item">
+<div class="cv-item-header">
+<div class="cv-item-title">
+<strong>University of Florida</strong> · <span class="cv-item-role">Research Assistant</span>
+</div>
+<div class="cv-item-meta">
+Jan 2022 – Jul 2022 · Remote
+</div>
+</div>
+<ul>
+<li>Classified and coded <strong>10,000+ photographs and images</strong> into structured background categories, assembling standardized datasets to support doctoral dissertation research on age discrimination.</li>
+<li>Screened and categorized academic literature for target keywords, empirical data and age-discrimination indicators to eliminate corpus redundancy and streamline downstream dissertation analysis.</li>
+</ul>
+</div>
+</section>
 <section id="data-science-projects" class="level2">
-<h2 class="anchored" data-anchor-id="data-science-projects">Data Science Projects</h2>
+<h2 data-anchor-id="data-science-projects">Data Science Projects</h2>
 <p><em>Under construction.</em></p>
 </section>
 <section id="econometrics-projects" class="level2">
-<h2 class="anchored" data-anchor-id="econometrics-projects">Econometrics Projects</h2>
+<h2 data-anchor-id="econometrics-projects">Econometrics Projects</h2>
 <div class="cv-item">
 <div class="cv-item-header">
 <div class="cv-item-title">
@@ -464,20 +531,6 @@ Jan 2024 – May 2024
 <ul>
 <li>Formulated a microeconomic expected-utility model evaluating how adolescent athletic participation and self-esteem operate as non-cognitive human capital inputs influencing long-run adult earnings trajectories.</li>
 <li>Specified and interpreted multivariate and interaction-term linear regression hypothesis tests, demonstrating that while youth self-esteem and sports participation exhibited statistically significant positive income effects (<span class="math inline">\(p &lt; 0.05\)</span>), their practical economic magnitude on adult wages was negligible.</li>
-</ul>
-</div>
-<div class="cv-item">
-<div class="cv-item-header">
-<div class="cv-item-title">
-<strong>Economics Independent Study</strong>
-</div>
-<div class="cv-item-meta">
-Jan 2024 – May 2024
-</div>
-</div>
-<ul>
-<li>Built a reproducible <strong>STATA</strong> microdata preparation pipeline for the National Education Longitudinal Study of 1988 (<code>NELS:88</code>), pruning extraneous survey variables, diagnosing extreme-value outliers and deduplicating multi-wave respondent records.</li>
-<li>Executed independent-variable multicollinearity diagnostics and estimated a <strong>two-step Heckman selection model</strong> to correct for non-random labor-force and longitudinal survey attrition bias.</li>
 </ul>
 </div>
 <div class="cv-item">
@@ -496,7 +549,7 @@ Jan 2024 – May 2024
 </div>
 </section>
 <section id="service-leadership" class="level2">
-<h2 class="anchored" data-anchor-id="service-leadership">Service &amp; Leadership</h2>
+<h2 data-anchor-id="service-leadership">Service &amp; Leadership</h2>
 <div class="cv-item">
 <div class="cv-item-header">
 <div class="cv-item-title">
@@ -525,7 +578,7 @@ Summer 2022 · Conshohocken, PA
 </div>
 </section>
 <section id="certifications-licensures" class="level2">
-<h2 class="anchored" data-anchor-id="certifications-licensures">Certifications &amp; Licensures</h2>
+<h2 data-anchor-id="certifications-licensures">Certifications &amp; Licensures</h2>
 <div class="cv-item">
 <ul>
 <li><strong>Young Involved Philadelphia (YIP) — Board Prep Program Certificate</strong> <em>(2025)</em> — <em>Nonprofit fiduciary oversight, board governance and civic leadership.</em></li>
@@ -567,13 +620,6 @@ Summer 2022 · Conshohocken, PA
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -638,7 +684,7 @@ Summer 2022 · Conshohocken, PA
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/phuonglantanaka\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

@@ -76,15 +76,18 @@
       .replace(/\/index\.html$/i, "")
       .replace(/^\/+|\/+$/g, "")
       .toLowerCase();
+    if (normPath === "") return "home";
     const slug = normPath.split("/").pop() || "";
     if (slug === "risk-validation") return "professional";
     if (slug === "artistic-projects") return "artistic";
     if (slug === "cv") return "cv";
-    return "home";
+    return null;
   };
 
   const applyLocalizedTitle = () => {
-    const dict = titles[resolvePageKey()] || titles.home;
+    const key = resolvePageKey();
+    if (!key) return;
+    const dict = titles[key];
     const rawPrimary = (navigator.languages && navigator.languages.length)
       ? navigator.languages[0]
       : (navigator.language || "en");
