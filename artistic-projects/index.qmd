@@ -8,7 +8,7 @@ toc: false
 ---
 
 :::: {.art-intro-bar}
-Almost everything here begins as an illegible rough sketch that goes through a few passes until the intent clicks, and from there I let the idea dictate the medium. I've been drawing since childhood, picking up habits from Calvin and Hobbes, Meanwhile, Panty & Stocking with Garterbelt and Mononoke—a mix of expressive linework, bold pacing and surreal detail. I'm drawn to small, slightly strange everyday moments and the tactile charm of hand-made imperfections, so I keep early drafts handy when building the finished piece.
+Almost everything here begins as an illegible rough sketch that goes through a few passes until the intent clicks, and from there I let the idea dictate the medium. I've been drawing since childhood, picking up habits from *Calvin and Hobbes*, *Meanwhile*, *Panty & Stocking with Garterbelt* and *Mononoke*—a mix of expressive linework, bold pacing and surreal detail. I'm drawn to small, slightly strange everyday moments and the tactile charm of hand-made imperfections, so I keep early drafts handy when building the finished piece.
 ::::
 
 ```{=html}
