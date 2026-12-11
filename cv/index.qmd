@@ -2,376 +2,178 @@
 title: "Curriculum Vitae"
 pagetitle: "Curriculum Vitae"
 title-prefix: ""
-subtitle: "Complete Academic, Professional & Research History"
-page-layout: article
-toc: true
-toc-title: "CV Sections"
-toc-depth: 2
+subtitle: "Academic, Professional & Research History"
+page-layout: full
+toc: false
+body-classes: cv-page
 ---
 
-:::: {.cv-summary-banner}
-::: {.cv-contact-row}
-<span><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Vancouver, BC <span class="cv-origin-note">(Originally Philadelphia, PA)</span></span>
-<a href="mailto:chloesurbeck@gmail.com"><i class="bi bi-envelope-fill" aria-hidden="true"></i> chloesurbeck@gmail.com</a>
-<a href="https://www.linkedin.com/in/chloesurbeck/" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</a>
-<a href="https://github.com/chloesurbeck" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
-:::
-
-::: {.cv-headline-pills}
-<span class="scope-pill scope-pill-primary">Quantitative Risk &amp; Model Governance</span>
-<span class="scope-pill scope-pill-primary">1st-Line Operations &amp; Trade Controls</span>
-<span class="scope-pill">Econometrics &amp; Statistical Modeling</span>
-<span class="scope-pill">Python · R · SQL · DAX · STATA</span>
-:::
-
-Master of Data Science candidate at the University of British Columbia with prior 1st-line securities operations and regulatory trade-control experience (**Janney Montgomery Scott**) and enterprise workforce capacity modeling experience (**Kenvue**). Grounded in econometrics (B.B.A. Economics, Temple University; NABE Applied Econometrics), specializing in bridging operational risk controls, automated data pipelines and quantitative risk validation.
+:::: {.cv-top-skills}
+- **Programming & Reproducibility:** Python (`pandas`, `NumPy`, `scikit-learn`, `statsmodels`, `Altair`, `pytest`), R, SQL (PostgreSQL), STATA, DAX, Git, Docker
+- **Quantitative & Risk Modeling:** Econometrics & Causal Inference (Heckman Selection, Regression Diagnostics), Supervised Learning, Probability Calibration, Stress Testing and Model Governance (SR 11-7 / SR 26-2, OSFI E-23)
+- **Financial & BI Platforms:** Bloomberg Terminal, FINRA TRACE, Vestmark, Power BI and Power Query
 ::::
 
 ```{=html}
-<div class="cv-filter-wrapper">
-  <span class="cv-filter-label">Filter experience &amp; projects by lens:</span>
-  <div class="cv-filter-bar" role="group" aria-label="Filter CV entries by professional focus">
-    <button type="button" class="cv-filter-pill active" data-filter="all" aria-pressed="true">All History</button>
-    <button type="button" class="cv-filter-pill" data-filter="quant" aria-pressed="false">Quant &amp; Data</button>
-    <button type="button" class="cv-filter-pill" data-filter="finance" aria-pressed="false">Finance &amp; Risk Controls</button>
-    <button type="button" class="cv-filter-pill" data-filter="ops" aria-pressed="false">Operations &amp; Controls</button>
-    <button type="button" class="cv-filter-pill" data-filter="business" aria-pressed="false">Business &amp; Strategy</button>
-    <button type="button" class="cv-filter-pill" data-filter="leadership" aria-pressed="false">Leadership &amp; Governance</button>
-  </div>
-</div>
+<nav class="cv-jump-bar" aria-label="Jump to CV section">
+  <a href="#education" class="cv-jump-pill">Education</a>
+  <a href="#professional-experience" class="cv-jump-pill">Professional Experience</a>
+  <a href="#data-science-projects" class="cv-jump-pill">Data Science Projects</a>
+  <a href="#econometrics-projects" class="cv-jump-pill">Econometrics Projects</a>
+  <a href="#service-leadership" class="cv-jump-pill">Service &amp; Leadership</a>
+  <a href="#certifications-licensures" class="cv-jump-pill">Certifications &amp; Licensures</a>
+</nav>
 ```
 
-## Education
+## Education {#education}
 
-:::: {.cv-entry}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>University of British Columbia – Faculty of Science</strong>  
-<span class="cv-role-name">Master of Data Science (MDS)</span>
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>University of British Columbia – Faculty of Science</strong> · <span class="cv-item-role">Master of Data Science (MDS)</span></div>
+  <div class="cv-item-meta">Aug 2026 – Expected Jun 2027 · Vancouver, BC</div>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">Aug 2026 – Expected Jun 2027</span>  
-<span class="cv-location">Vancouver, BC</span>
-</div>
+
+- **Quantitative & Statistical Modeling Coursework:** Statistical Inference & Computation I (`DSCI 552`), Supervised Learning I (`DSCI 571`), Regression I (`DSCI 561`), Feature & Model Selection (`DSCI 573`), Descriptive Statistics & Probability (`DSCI 551`) and Data Visualization I (`DSCI 531`).
+- **Computing & Data Engineering Coursework:** Algorithms & Data Structures (`DSCI 512`), Databases & Data Retrieval (`DSCI 513`), Data Science Workflows & Reproducibility (`DSCI 522`), Data Wrangling (`DSCI 523`), Programming for Data Science (`DSCI 511`) and Computing Platforms for Data Science (`DSCI 521`).
 :::
 
-- **Quantitative & Statistical Modeling Coursework:** Statistical Inference & Computation I (`DSCI 552`), Supervised Learning I (`DSCI 571`), Regression I (`DSCI 561`), Feature & Model Selection (`DSCI 573`), Descriptive Statistics & Probability (`DSCI 551`), Data Visualization I (`DSCI 531`).
-- **Computing & Data Engineering Coursework:** Algorithms & Data Structures (`DSCI 512`), Databases & Data Retrieval (`DSCI 513`), Data Science Workflows & Reproducibility (`DSCI 522`), Data Wrangling (`DSCI 523`), Programming for Data Science (`DSCI 511`), Computing Platforms for Data Science (`DSCI 521`).
-::::
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Temple University – Fox School of Business</strong> · <span class="cv-item-role">Bachelor of Business Administration (B.B.A.), Major in Economics</span></div>
+  <div class="cv-item-meta">May 2024 · Philadelphia, PA</div>
+</div>
 
-:::: {.cv-entry}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>Temple University – Fox School of Business</strong>  
-<span class="cv-role-name">Bachelor of Business Administration (B.B.A.), Major in Economics</span>
-</div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">May 2024</span>  
-<span class="cv-location">Philadelphia, PA</span>
-</div>
+- **Econometrics & Quantitative Coursework:** Introduction to Econometrics, Statistical Business Analytics, Intermediate Microeconomic Analysis, Intermediate Macroeconomic Analysis, Financial Management and Operations Management.
+- **Policy, Governance & Writing Coursework:** Economic Writing Seminar, Energy, Ecology & the Economy, Global Business Policies, Business, Society & Ethics and Leadership & Organizational Management.
 :::
 
-- **Econometrics & Quantitative Coursework:** Introduction to Econometrics, Statistical Business Analytics, Intermediate Microeconomic Analysis, Intermediate Macroeconomic Analysis, Financial Management, Operations Management.
-- **Policy, Governance & Writing Coursework:** Economic Writing Seminar, Energy, Ecology & the Economy, Global Business Policies, Business, Society & Ethics, Leadership & Organizational Management.
-::::
+## Professional Experience {#professional-experience}
 
----
-
-## Professional Experience
-
-:::: {.cv-section-items data-section="experience"}
-
-::: {.cv-entry data-category="quant ops"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>Kenvue</strong> <span class="cv-contract-note">(Contract Consultant)</span>  
-<span class="cv-role-name">Portfolio &amp; Programs Analyst</span>  
-<span class="cv-scope-subtitle">(Operational Capacity Modeling &amp; KPI Reporting)</span>
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Kenvue</strong> <span class="cv-item-note">(Contract Consultant)</span> · <span class="cv-item-role">Portfolio &amp; Programs Analyst</span></div>
+  <div class="cv-item-meta">Oct 2025 – Present · Lititz, PA</div>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">Oct 2025 – Present</span>  
-<span class="cv-location">Lititz, PA</span>
-</div>
-:::
 
 - Engineered interactive Power BI dashboards and automated Power Query data models tracking full-time equivalent (FTE) allocations across **4 regional facilities** to optimize workforce capacity and site-level resource management, automating recurring data-prep workflows to reduce manual weekly reporting overhead at a primary site.
 - Developed complex DAX measures to quantify average capacity gaps, department overcapacity thresholds and overall workforce utilization percentages, enabling proactive staffing and resource-rebalancing decisions.
 - Synthesized weekly volume-tracking operational KPIs and site-level SharePoint commentary files into executive PowerPoint briefings for senior leadership to drive cross-site efficiency improvements.
-
-::: {.cv-tag-row}
-<span class="cv-domain-tag">Quant &amp; Data</span>
-<span class="cv-domain-tag">Operations &amp; Controls</span>
-:::
 :::
 
-::: {.cv-org-group data-category="finance ops"}
-::: {.cv-org-group-header}
-<div class="cv-role-title-block">
-<strong>Janney Montgomery Scott</strong> <span class="cv-contract-note">(One-Year Contract · Internal Progression)</span>
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Janney Montgomery Scott</strong> <span class="cv-item-note">(One-Year Contract · Internal Progression)</span></div>
+  <div class="cv-item-meta">Sep 2024 – Sep 2025 · Philadelphia, PA</div>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">Sep 2024 – Sep 2025</span>  
-<span class="cv-location">Philadelphia, PA</span>
-</div>
-:::
 
-::: {.cv-subrole data-category="finance ops"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<span class="cv-role-name">Operations Trade Support Associate</span>  
-<span class="cv-scope-subtitle">(1st-Line Trade Controls &amp; Regulatory Reporting — Wealth / Taxable Securities)</span>
+<div class="cv-subitem">
+<div class="cv-subitem-header">
+  <span class="cv-item-role">Operations Trade Support Associate</span> <span class="cv-item-note">(1st-Line Trade Controls &amp; Regulatory Reporting — Wealth / Taxable Securities)</span>
+  <span class="cv-item-meta">Feb 2025 – Sep 2025</span>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">Feb 2025 – Sep 2025</span>
-</div>
-:::
 
 - Diagnosed and resolved **5–15 critical and emergency trade execution breaks daily** utilizing the Bloomberg Terminal, performing root-cause analysis on settlement discrepancies to determine resolution pathways and mitigate market exposure under tight deadlines.
 - Audited and processed impromptu complex taxable securities transactions across **Vestmark and FINRA TRACE**, enforcing data integrity, transaction accuracy and strict compliance with broker-dealer regulatory reporting standards.
 - Conducted recurring (**~3× weekly**), monthly and ad-hoc multi-party ledger reconciliations ("free money" breaks) directly with institutional counterparties to resolve cash and settlement variances and validate trade balance accuracy across client portfolios.
-:::
+</div>
 
-::: {.cv-subrole data-category="finance ops"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<span class="cv-role-name">Data Entry Associate</span>  
-<span class="cv-scope-subtitle">(Client Onboarding Controls &amp; Legal Documentation Governance)</span>
+<div class="cv-subitem">
+<div class="cv-subitem-header">
+  <span class="cv-item-role">Data Entry Associate</span> <span class="cv-item-note">(Client Onboarding Controls &amp; Legal Documentation Governance)</span>
+  <span class="cv-item-meta">Sep 2024 – Jan 2025</span>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">Sep 2024 – Jan 2025</span>
-</div>
-:::
 
 - Resolved cross-branch client onboarding and documentation discrepancies to open **up to 20 client accounts per day** ahead of end-of-day operational cutoffs, earning mid-contract progression into Operations Trade Support.
 - Maintained low queue backlogs in **SMART** operational workflow systems by auditing and processing Powers of Attorney (POA), Transfers on Death (TOD) and digital client onboarding documentation for completeness and fiduciary compliance.
 - Supported operations managers on high-volume onboarding sprints and archival digitization initiatives to clear backlogged physical client files.
-:::
-
-::: {.cv-tag-row}
-<span class="cv-domain-tag">Finance &amp; Risk Controls</span>
-<span class="cv-domain-tag">Operations &amp; Controls</span>
-:::
-:::
-
-::: {.cv-entry data-category="business ops"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>Perspecta</strong>  
-<span class="cv-role-name">Business Development Intern</span>  
-<span class="cv-scope-subtitle">(Market Intelligence &amp; CRM Pipeline Standardization)</span>
-</div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">May 2023 – Aug 2023</span>  
-<span class="cv-location">Langhorne, PA</span>
 </div>
 :::
+
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Perspecta</strong> · <span class="cv-item-role">Business Development Intern</span></div>
+  <div class="cv-item-meta">May 2023 – Aug 2023 · Langhorne, PA</div>
+</div>
 
 - Synthesized competitor intelligence and institutional client dossiers—covering executive leadership, product lines, geographic footprints and market developments—to brief senior leadership prior to business development engagements.
 - Standardized **Salesforce CRM** record-keeping schemas and pipeline tracking workflows to reflect restructured opportunity stages and centralize longitudinal client communication logs in an accessible format.
 - Designed automated outbound campaigns in **Salesrobot** paired with tailored **LinkedIn Sales Navigator** searches, generating **300+ qualified B2B sales leads**.
-
-::: {.cv-tag-row}
-<span class="cv-domain-tag">Business &amp; Strategy</span>
-<span class="cv-domain-tag">Operations &amp; Controls</span>
-:::
 :::
 
-::: {.cv-entry data-category="business"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>Aflac</strong>  
-<span class="cv-role-name">Sales Intern</span>  
-<span class="cv-scope-subtitle">(Licensed Supplemental Insurance Advisory &amp; Client Retention)</span>
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Aflac</strong> · <span class="cv-item-role">Sales Intern</span></div>
+  <div class="cv-item-meta">May 2022 – Aug 2022 · Conshohocken, PA</div>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">May 2022 – Aug 2022</span>  
-<span class="cv-location">Conshohocken, PA</span>
-</div>
-:::
 
 - Conducted prospective B2B and individual client outreach across Greater Philadelphia via cold calling and in-person consultations to enroll clients in supplemental insurance coverage backed by a Fortune 500 carrier (obtaining Pennsylvania Resident Insurance Producer licensure).
 - Cultivated ongoing relationships with established policyholders to support policy retention, coverage expansion and long-term account continuity.
 - Coordinated a **six-member intern team** to execute regional new and gently used clothing drives, deploying community donation boxes in partnership with **Purple Heart**.
-
-::: {.cv-tag-row}
-<span class="cv-domain-tag">Business &amp; Strategy</span>
-:::
 :::
 
-::::
+## Data Science Projects {#data-science-projects}
 
----
+*Under construction.*
 
-## Data Engineering & Econometric Research Projects
+## Econometrics Projects {#econometrics-projects}
 
-:::: {.cv-section-items data-section="projects"}
-
-::: {.cv-entry data-category="quant"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>Automated Media Data Pipeline &amp; Web Application</strong>  
-<span class="cv-scope-subtitle">(End-to-End Python ETL, REST API Enrichment &amp; PostgreSQL Database Architecture)</span>
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Senior Economics Capstone</strong> · <span class="cv-item-note">Expected-Utility Human Capital Modeling &amp; Earnings Hypothesis Testing</span></div>
+  <div class="cv-item-meta">Jan 2024 – May 2024</div>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">Sep 2026 – Present</span>
-</div>
-:::
-
-- Architected an automated Python ETL pipeline to clean, deduplicate and standardize **4,600+ heterogeneous records** across six relational domains (books, films, television, music, comics, video games), integrating external REST APIs to impute missing metadata and classifications.
-- Designed a normalized **PostgreSQL** schema in **Supabase** with custom indexing and Row-Level Security (RLS) policies, paired with a responsive web application for real-time multi-category querying, search and live database synchronization.
-
-::: {.cv-tag-row}
-<span class="cv-domain-tag">Quant &amp; Data</span>
-:::
-:::
-
-::: {.cv-entry data-category="quant"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>Senior Economics Capstone</strong>  
-<span class="cv-scope-subtitle">(Expected-Utility Human Capital Modeling &amp; Earnings Hypothesis Testing)</span>
-</div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">Jan 2024 – May 2024</span>
-</div>
-:::
 
 - Formulated a microeconomic expected-utility model evaluating how adolescent athletic participation and self-esteem operate as non-cognitive human capital inputs influencing long-run adult earnings trajectories.
 - Specified and interpreted multivariate and interaction-term linear regression hypothesis tests, demonstrating that while youth self-esteem and sports participation exhibited statistically significant positive income effects ($p < 0.05$), their practical economic magnitude on adult wages was negligible.
-
-::: {.cv-tag-row}
-<span class="cv-domain-tag">Quant &amp; Data</span>
-:::
 :::
 
-::: {.cv-entry data-category="quant"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>Economics Independent Study</strong>  
-<span class="cv-scope-subtitle">(Longitudinal Microdata Engineering &amp; Heckman Sample-Selection Econometrics)</span>
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Economics Independent Study</strong> · <span class="cv-item-note">Longitudinal Microdata Engineering &amp; Heckman Sample-Selection Econometrics</span></div>
+  <div class="cv-item-meta">Jan 2024 – May 2024</div>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">Jan 2024 – May 2024</span>
-</div>
-:::
 
 - Built a reproducible **STATA** microdata preparation pipeline for the National Education Longitudinal Study of 1988 (`NELS:88`), pruning extraneous survey variables, diagnosing extreme-value outliers and deduplicating multi-wave respondent records.
 - Executed independent-variable multicollinearity diagnostics and estimated a **two-step Heckman selection model** to correct for non-random labor-force and longitudinal survey attrition bias.
-
-::: {.cv-tag-row}
-<span class="cv-domain-tag">Quant &amp; Data</span>
-:::
 :::
 
-::: {.cv-entry data-category="quant business"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>Energy, Ecology &amp; the Economy Study</strong>  
-<span class="cv-scope-subtitle">(Environmental-Economic Cost-Benefit Analysis — Great Barrier Reef Restoration)</span>
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Energy, Ecology &amp; the Economy Study</strong> · <span class="cv-item-note">Environmental-Economic Cost-Benefit Analysis — Great Barrier Reef Restoration</span></div>
+  <div class="cv-item-meta">Jan 2024 – May 2024</div>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">Jan 2024 – May 2024</span>
-</div>
-:::
 
 - Conducted a comprehensive environmental-economic cost-benefit valuation projecting an **annual net economic benefit of AU\$409 million** from large-scale coral reef restoration initiatives.
 - Formulated actionable resource-allocation policy targets—anchoring on a **3% annual increase in coral recovery across 204,575 hectares**—projected to generate **over AU\$327 million annually** in direct tourism and fisheries revenue.
-
-::: {.cv-tag-row}
-<span class="cv-domain-tag">Quant &amp; Data</span>
-<span class="cv-domain-tag">Business &amp; Strategy</span>
-:::
 :::
 
-::::
+## Service & Leadership {#service-leadership}
 
----
-
-## Leadership, Governance & Civic Engagement
-
-:::: {.cv-section-items data-section="leadership"}
-
-::: {.cv-entry data-category="leadership finance"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>Young Involved Philadelphia (YIP)</strong>  
-<span class="cv-role-name">Board Prep Program Cohort</span>  
-<span class="cv-scope-subtitle">(Nonprofit Fiduciary Oversight &amp; Governance Training)</span>
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Young Involved Philadelphia (YIP)</strong> · <span class="cv-item-role">Board Prep Program Cohort</span></div>
+  <div class="cv-item-meta">2025 · Philadelphia, PA</div>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">2025</span>  
-<span class="cv-location">Philadelphia, PA</span>
-</div>
-:::
 
 - Completed intensive training in nonprofit board governance, fiduciary risk oversight, financial stewardship and civic leadership preparing emerging professionals for board service across Greater Philadelphia.
-
-::: {.cv-tag-row}
-<span class="cv-domain-tag">Leadership &amp; Governance</span>
-<span class="cv-domain-tag">Finance &amp; Risk Controls</span>
-:::
 :::
 
-::: {.cv-entry data-category="leadership business"}
-::: {.cv-role-header}
-<div class="cv-role-title-block">
-<strong>Purple Heart Partnership (via Aflac)</strong>  
-<span class="cv-role-name">Regional Donation Drive Coordinator</span>
+::: {.cv-item}
+<div class="cv-item-header">
+  <div class="cv-item-title"><strong>Purple Heart Partnership (via Aflac)</strong> · <span class="cv-item-role">Regional Donation Drive Coordinator</span></div>
+  <div class="cv-item-meta">Summer 2022 · Conshohocken, PA</div>
 </div>
-<div class="cv-role-meta">
-<span class="cv-date-badge">Summer 2022</span>  
-<span class="cv-location">Conshohocken, PA</span>
-</div>
-:::
 
 - Led a six-person team organizing regional clothing collection boxes and community donations across the Greater Philadelphia area supporting veterans and families.
-
-::: {.cv-tag-row}
-<span class="cv-domain-tag">Leadership &amp; Governance</span>
-<span class="cv-domain-tag">Business &amp; Strategy</span>
-:::
 :::
 
-::::
+## Certifications & Licensures {#certifications-licensures}
 
----
-
-## Certifications, Licensure & Ethical Commitments
-
-:::: {.cv-entry}
+::: {.cv-item}
 - **Young Involved Philadelphia (YIP) — Board Prep Program Certificate** *(2025)* — *Nonprofit fiduciary oversight, board governance and civic leadership.*
 - **National Association for Business Economics (NABE) — Applied Econometrics Certificate** *(2024)* — *Applied cross-sectional, longitudinal and time-series econometric estimation and inference.*
-- **The MBA Oath** *(2023)* — *Voluntary ethical commitment to responsible value creation, transparency and enterprise integrity.*
 - **Pennsylvania Resident Insurance Producer License** *(Issued 2022)* — *State regulatory examination and compliance credential for supplemental insurance advisory.*
-::::
-
----
-
-## Technical Skills & Domain Stack
-
-:::: {.cv-skills-grid}
-
-::: {.cv-skill-card}
-#### Quantitative, Econometric & Statistical Methods
-Heckman Two-Step Sample-Selection Modeling · Multivariate &amp; Logistic Regression · Supervised Classification · Hypothesis Testing &amp; Statistical Inference · Multicollinearity &amp; Outlier Diagnostics · Economic Cost-Benefit Valuation
 :::
-
-::: {.cv-skill-card}
-#### Operations, Controls &amp; Regulatory Governance
-1st-Line Securities Trade Break Root-Cause Analysis · FINRA TRACE Regulatory Reporting · Multi-Party Counterparty Ledger Reconciliation · Fiduciary Onboarding Controls (POA / TOD) · Workforce Capacity &amp; Utilization KPI Modeling
-:::
-
-::: {.cv-skill-card}
-#### Programming, Data Engineering &amp; Reproducibility
-Python (`pandas`, `NumPy`, `scikit-learn`, `statsmodels`, `matplotlib`, `Altair`, `pytest`) · R · SQL (PostgreSQL) · DAX · STATA · Docker · `uv` · Git / GitHub · Bash / Unix CLI · REST APIs · Quarto · Typst
-:::
-
-::: {.cv-skill-card}
-#### Financial, BI &amp; Enterprise Platforms
-Bloomberg Terminal · Vestmark · SMART Operational Queues · Power BI · Power Query · SharePoint · Microsoft Excel · Supabase · Salesforce CRM · Salesrobot · LinkedIn Sales Navigator
-:::
-
-::::
 
 <!-- ==========================================================================
      BOOKMARKED FUTURE ADDITIONS (UNCOMMENT WHEN READY TO PUBLISH IN 2027)
@@ -385,7 +187,7 @@ Bloomberg Terminal · Vestmark · SMART Operational Queues · Power BI · Power 
 
      2. UBC MDS Block 2 Flagship — Champion-vs.-Challenger Credit/AML Validation Report
         - 1st-line LightGBM/XGBoost champion vs. 2nd-line penalized GLM challenger, macro stress testing,
-          PSI/CSI drift monitoring, and formal SR 26-2 / OSFI E-23 Matters Requiring Attention (MRA) table.
+          PSI/CSI drift monitoring and formal SR 26-2 / OSFI E-23 Matters Requiring Attention (MRA) table.
 
      3. UBC MDS DSCI 522 — Predicting Unanimous Approval in Vancouver City Council Votes (Nov–Dec 2026)
         - Containerized Docker / uv / Quarto / pytest ML pipeline evaluating 7,665 municipal council votes
@@ -400,41 +202,3 @@ Bloomberg Terminal · Vestmark · SMART Operational Queues · Power BI · Power 
         - Advanced UBC MDS Blocks 4–6 (Time Series, Bayesian Inference, Unsupervised/Deep Learning, Capstone)
         - Optional: GARP FRM Part I Candidate (May 2027)
      ========================================================================== -->
-
-```{=html}
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const buttons = document.querySelectorAll(".cv-filter-pill");
-  const filterGroups = document.querySelectorAll(".cv-section-items");
-
-  buttons.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      const selected = btn.getAttribute("data-filter");
-
-      buttons.forEach(function (b) {
-        const isActive = b === btn;
-        b.classList.toggle("active", isActive);
-        b.setAttribute("aria-pressed", isActive ? "true" : "false");
-      });
-
-      filterGroups.forEach(function (group) {
-        const entries = group.querySelectorAll(":scope > .cv-entry, :scope > .cv-org-group");
-        let visibleCount = 0;
-
-        entries.forEach(function (entry) {
-          const cats = (entry.getAttribute("data-category") || "").split(/\s+/).filter(Boolean);
-          const show = selected === "all" || cats.includes(selected);
-          entry.style.display = show ? "" : "none";
-          if (show) visibleCount += 1;
-        });
-
-        const sectionEl = group.closest("section");
-        if (sectionEl) {
-          sectionEl.style.display = visibleCount > 0 ? "" : "none";
-        }
-      });
-    });
-  });
-});
-</script>
-```

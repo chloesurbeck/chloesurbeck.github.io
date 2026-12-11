@@ -220,6 +220,15 @@ ul.task-list li input[type="checkbox"] {
 </aside>
 
 <script>
+(function () {
+  const sb = document.getElementById("site-sidebar");
+  if (sb && sb.parentElement !== document.body) {
+    document.body.insertBefore(sb, document.body.firstChild);
+  }
+})();
+</script>
+
+<script>
 document.addEventListener("DOMContentLoaded", function () {
   const normPath = window.location.pathname
     .replace(/\/index\.html$/i, "")
