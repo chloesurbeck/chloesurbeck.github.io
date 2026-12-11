@@ -2,32 +2,13 @@
 title: "Risk & Validation"
 pagetitle: "Professional Projects"
 title-prefix: ""
-subtitle: "Quantitative Risk Modeling (1st Line) & Model Risk Management (2nd Line)"
+subtitle: "Quantitative Risk Modeling & Model Risk Management"
 page-layout: full
 toc: false
 ---
 
-:::: {.risk-scope-strip}
-<span class="scope-pill scope-pill-primary">SR 11-7 / SR 26-2</span>
-<span class="scope-pill scope-pill-primary">OSFI Guideline E-23</span>
-<span class="scope-pill">PRA SS1/23 · EU AI Act</span>
-<span class="scope-pill">Python · R · SQL · pytest · Quarto</span>
+:::: {.risk-intro-bar}
+Working around live trade breaks and operational bottlenecks taught me how quickly clean summary metrics can hide messy edge cases when real decisions are on the line. That experience made me care just as much about *how* a model breaks—fragile assumptions, silent data drift and tail behavior under stress—as how well it scores on a clean test set. My work here approaches quantitative risk from both sides of the desk: building transparent, reproducible models from scratch and pressure-testing them with challenger benchmarks and visual diagnostics that stakeholders can genuinely interrogate.
 ::::
 
----
-
-### Background & Technical Scope
-
-- **Academic Pedigree:** Master of Data Science (MDS), University of British Columbia (Expected June 2027); B.B.A. in Economics, Temple University.
-- **Industry Experience:** Portfolio & Programs Analyst at **Kenvue** (executive KPI synthesis, DAX capacity modeling); Operations Trade Support at **Janney Montgomery Scott** (Bloomberg anomaly root-cause, FINRA TRACE regulatory audits, multi-party reconciliations).
-- **Validation Focus:** Independent challenger benchmarking, probability calibration, PSI/CSI drift monitoring, stress testing and formal Matters Requiring Attention (MRA) governance documentation.
-
----
-
-### Flagship Validation Dossiers & Notes
-
-:::: {.risk-status-card}
-**Currently in Development**
-
-Model validation dossiers (Champion vs. Challenger credit/risk audits, `pytest` boundary-invariant suites and SR 26-2 / OSFI E-23 validation reports) and short-form MRM governance notes are being built during my UBC MDS coursework and will be published here soon.
-::::
+*Projects are currently under development.*
