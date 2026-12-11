@@ -20,7 +20,7 @@ toc: false
 
 - **Academic Pedigree:** Master of Data Science (MDS), University of British Columbia (Expected June 2027); B.B.A. in Economics, Temple University.
 - **Industry Experience:** Portfolio & Programs Analyst at **Kenvue** (executive KPI synthesis, DAX capacity modeling); Operations Trade Support at **Janney Montgomery Scott** (Bloomberg anomaly root-cause, FINRA TRACE regulatory audits, multi-party reconciliations).
-- **Validation Focus:** Independent challenger benchmarking, probability calibration, PSI/CSI drift monitoring, stress testing, and formal Matters Requiring Attention (MRA) governance documentation.
+- **Validation Focus:** Independent challenger benchmarking, probability calibration, PSI/CSI drift monitoring, stress testing and formal Matters Requiring Attention (MRA) governance documentation.
 
 ---
 
@@ -29,5 +29,5 @@ toc: false
 :::: {.risk-status-card}
 **Currently in Development**
 
-Model validation dossiers (Champion vs. Challenger credit/risk audits, `pytest` boundary-invariant suites, and SR 26-2 / OSFI E-23 validation reports) and short-form MRM governance notes are being built during my UBC MDS coursework and will be published here soon.
+Model validation dossiers (Champion vs. Challenger credit/risk audits, `pytest` boundary-invariant suites and SR 26-2 / OSFI E-23 validation reports) and short-form MRM governance notes are being built during my UBC MDS coursework and will be published here soon.
 ::::

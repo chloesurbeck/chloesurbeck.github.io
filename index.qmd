@@ -13,7 +13,7 @@ body-classes: home-about
 
 I'm a Philadelphia-born, Vancouver-based quantitative data scientist and visual artist interested in making sense of complicated worlds and translating them clearly, grounded in human context.
 
-Instead of siloing these interests, I let them build on one another—both train me to slow down and notice structure, proportion, and the details beneath surface assumptions.
+Instead of siloing these interests, I let them build on one another—both train me to slow down and notice structure, proportion and the details beneath surface assumptions.
 
 An artist's eye draws me toward clear, intuitive diagnostics people can genuinely see and trust, while an analyst's rigor gives my creative work structure and intention.
 :::
@@ -50,7 +50,7 @@ Combining strict data governance with clear visual diagnostics is what drives my
 :::
 
 ::: {.split-panel-footer}
-Model validation reports, governance notes, and audited risk repositories.
+Model validation reports, governance notes and audited risk repositories.
 
 ```{=html}
 <a href="risk-validation/" class="home-cta-btn">Professional Projects</a>
@@ -71,15 +71,15 @@ Model validation reports, governance notes, and audited risk repositories.
 :::
 
 ::: {.split-panel-body}
-I publish visual art and rough animation as **Phuong Lan Tanaka**, drawing from **nostalgic media**, **zine textures**, and **offbeat humor**.
+I publish visual art and rough animation as **Phuong Lan Tanaka**, drawing from **nostalgic media**, **zine textures** and **offbeat humor**.
 
-My longtime studio practice spans loose ink sketchbook linework, layered halftone photo-collage, and frame-by-frame motion.
+My longtime studio practice spans loose ink sketchbook linework, layered halftone photo-collage and frame-by-frame motion.
 
-Dropping stylized characters into tactile, slightly surreal everyday scenes is how I explore **visual storytelling**, **analog warmth**, and **playful contrast** across mediums.
+Dropping stylized characters into tactile, slightly surreal everyday scenes is how I explore **visual storytelling**, **analog warmth** and **playful contrast** across mediums.
 :::
 
 ::: {.split-panel-footer}
-Selected sketches, collages, and rough animations (2020–2025).
+Selected sketches, collages and rough animations (2020–2025).
 
 ```{=html}
 <a href="artistic-projects/" class="home-cta-btn">Artistic Projects</a>

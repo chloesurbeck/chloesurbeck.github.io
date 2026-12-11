@@ -24,7 +24,7 @@ toc-depth: 2
 <span class="scope-pill">Python · R · SQL · DAX · STATA</span>
 :::
 
-Master of Data Science candidate at the University of British Columbia with prior 1st-line securities operations and regulatory trade-control experience (**Janney Montgomery Scott**) and enterprise workforce capacity modeling experience (**Kenvue**). Grounded in econometrics (B.B.A. Economics, Temple University; NABE Applied Econometrics), specializing in bridging operational risk controls, automated data pipelines, and quantitative risk validation.
+Master of Data Science candidate at the University of British Columbia with prior 1st-line securities operations and regulatory trade-control experience (**Janney Montgomery Scott**) and enterprise workforce capacity modeling experience (**Kenvue**). Grounded in econometrics (B.B.A. Economics, Temple University; NABE Applied Econometrics), specializing in bridging operational risk controls, automated data pipelines and quantitative risk validation.
 ::::
 
 ```{=html}
@@ -95,7 +95,7 @@ Master of Data Science candidate at the University of British Columbia with prio
 :::
 
 - Engineered interactive Power BI dashboards and automated Power Query data models tracking full-time equivalent (FTE) allocations across **4 regional facilities** to optimize workforce capacity and site-level resource management, automating recurring data-prep workflows to reduce manual weekly reporting overhead at a primary site.
-- Developed complex DAX measures to quantify average capacity gaps, department overcapacity thresholds, and overall workforce utilization percentages, enabling proactive staffing and resource-rebalancing decisions.
+- Developed complex DAX measures to quantify average capacity gaps, department overcapacity thresholds and overall workforce utilization percentages, enabling proactive staffing and resource-rebalancing decisions.
 - Synthesized weekly volume-tracking operational KPIs and site-level SharePoint commentary files into executive PowerPoint briefings for senior leadership to drive cross-site efficiency improvements.
 
 ::: {.cv-tag-row}
@@ -127,8 +127,8 @@ Master of Data Science candidate at the University of British Columbia with prio
 :::
 
 - Diagnosed and resolved **5–15 critical and emergency trade execution breaks daily** utilizing the Bloomberg Terminal, performing root-cause analysis on settlement discrepancies to determine resolution pathways and mitigate market exposure under tight deadlines.
-- Audited and processed impromptu complex taxable securities transactions across **Vestmark and FINRA TRACE**, enforcing data integrity, transaction accuracy, and strict compliance with broker-dealer regulatory reporting standards.
-- Conducted recurring (**~3× weekly**), monthly, and ad-hoc multi-party ledger reconciliations ("free money" breaks) directly with institutional counterparties to resolve cash and settlement variances and validate trade balance accuracy across client portfolios.
+- Audited and processed impromptu complex taxable securities transactions across **Vestmark and FINRA TRACE**, enforcing data integrity, transaction accuracy and strict compliance with broker-dealer regulatory reporting standards.
+- Conducted recurring (**~3× weekly**), monthly and ad-hoc multi-party ledger reconciliations ("free money" breaks) directly with institutional counterparties to resolve cash and settlement variances and validate trade balance accuracy across client portfolios.
 :::
 
 ::: {.cv-subrole data-category="finance ops"}
@@ -143,7 +143,7 @@ Master of Data Science candidate at the University of British Columbia with prio
 :::
 
 - Resolved cross-branch client onboarding and documentation discrepancies to open **up to 20 client accounts per day** ahead of end-of-day operational cutoffs, earning mid-contract progression into Operations Trade Support.
-- Maintained low queue backlogs in **SMART** operational workflow systems by auditing and processing Powers of Attorney (POA), Transfers on Death (TOD), and digital client onboarding documentation for completeness and fiduciary compliance.
+- Maintained low queue backlogs in **SMART** operational workflow systems by auditing and processing Powers of Attorney (POA), Transfers on Death (TOD) and digital client onboarding documentation for completeness and fiduciary compliance.
 - Supported operations managers on high-volume onboarding sprints and archival digitization initiatives to clear backlogged physical client files.
 :::
 
@@ -166,7 +166,7 @@ Master of Data Science candidate at the University of British Columbia with prio
 </div>
 :::
 
-- Synthesized competitor intelligence and institutional client dossiers—covering executive leadership, product lines, geographic footprints, and market developments—to brief senior leadership prior to business development engagements.
+- Synthesized competitor intelligence and institutional client dossiers—covering executive leadership, product lines, geographic footprints and market developments—to brief senior leadership prior to business development engagements.
 - Standardized **Salesforce CRM** record-keeping schemas and pipeline tracking workflows to reflect restructured opportunity stages and centralize longitudinal client communication logs in an accessible format.
 - Designed automated outbound campaigns in **Salesrobot** paired with tailored **LinkedIn Sales Navigator** searches, generating **300+ qualified B2B sales leads**.
 
@@ -190,7 +190,7 @@ Master of Data Science candidate at the University of British Columbia with prio
 :::
 
 - Conducted prospective B2B and individual client outreach across Greater Philadelphia via cold calling and in-person consultations to enroll clients in supplemental insurance coverage backed by a Fortune 500 carrier (obtaining Pennsylvania Resident Insurance Producer licensure).
-- Cultivated ongoing relationships with established policyholders to support policy retention, coverage expansion, and long-term account continuity.
+- Cultivated ongoing relationships with established policyholders to support policy retention, coverage expansion and long-term account continuity.
 - Coordinated a **six-member intern team** to execute regional new and gently used clothing drives, deploying community donation boxes in partnership with **Purple Heart**.
 
 ::: {.cv-tag-row}
@@ -217,8 +217,8 @@ Master of Data Science candidate at the University of British Columbia with prio
 </div>
 :::
 
-- Architected an automated Python ETL pipeline to clean, deduplicate, and standardize **4,600+ heterogeneous records** across six relational domains (books, films, television, music, comics, video games), integrating external REST APIs to impute missing metadata and classifications.
-- Designed a normalized **PostgreSQL** schema in **Supabase** with custom indexing and Row-Level Security (RLS) policies, paired with a responsive web application for real-time multi-category querying, search, and live database synchronization.
+- Architected an automated Python ETL pipeline to clean, deduplicate and standardize **4,600+ heterogeneous records** across six relational domains (books, films, television, music, comics, video games), integrating external REST APIs to impute missing metadata and classifications.
+- Designed a normalized **PostgreSQL** schema in **Supabase** with custom indexing and Row-Level Security (RLS) policies, paired with a responsive web application for real-time multi-category querying, search and live database synchronization.
 
 ::: {.cv-tag-row}
 <span class="cv-domain-tag">Quant &amp; Data</span>
@@ -255,7 +255,7 @@ Master of Data Science candidate at the University of British Columbia with prio
 </div>
 :::
 
-- Built a reproducible **STATA** microdata preparation pipeline for the National Education Longitudinal Study of 1988 (`NELS:88`), pruning extraneous survey variables, diagnosing extreme-value outliers, and deduplicating multi-wave respondent records.
+- Built a reproducible **STATA** microdata preparation pipeline for the National Education Longitudinal Study of 1988 (`NELS:88`), pruning extraneous survey variables, diagnosing extreme-value outliers and deduplicating multi-wave respondent records.
 - Executed independent-variable multicollinearity diagnostics and estimated a **two-step Heckman selection model** to correct for non-random labor-force and longitudinal survey attrition bias.
 
 ::: {.cv-tag-row}
@@ -304,7 +304,7 @@ Master of Data Science candidate at the University of British Columbia with prio
 </div>
 :::
 
-- Completed intensive training in nonprofit board governance, fiduciary risk oversight, financial stewardship, and civic leadership preparing emerging professionals for board service across Greater Philadelphia.
+- Completed intensive training in nonprofit board governance, fiduciary risk oversight, financial stewardship and civic leadership preparing emerging professionals for board service across Greater Philadelphia.
 
 ::: {.cv-tag-row}
 <span class="cv-domain-tag">Leadership &amp; Governance</span>
@@ -339,9 +339,9 @@ Master of Data Science candidate at the University of British Columbia with prio
 ## Certifications, Licensure & Ethical Commitments
 
 :::: {.cv-entry}
-- **Young Involved Philadelphia (YIP) — Board Prep Program Certificate** *(2025)* — *Nonprofit fiduciary oversight, board governance, and civic leadership.*
-- **National Association for Business Economics (NABE) — Applied Econometrics Certificate** *(2024)* — *Applied cross-sectional, longitudinal, and time-series econometric estimation and inference.*
-- **The MBA Oath** *(2023)* — *Voluntary ethical commitment to responsible value creation, transparency, and enterprise integrity.*
+- **Young Involved Philadelphia (YIP) — Board Prep Program Certificate** *(2025)* — *Nonprofit fiduciary oversight, board governance and civic leadership.*
+- **National Association for Business Economics (NABE) — Applied Econometrics Certificate** *(2024)* — *Applied cross-sectional, longitudinal and time-series econometric estimation and inference.*
+- **The MBA Oath** *(2023)* — *Voluntary ethical commitment to responsible value creation, transparency and enterprise integrity.*
 - **Pennsylvania Resident Insurance Producer License** *(Issued 2022)* — *State regulatory examination and compliance credential for supplemental insurance advisory.*
 ::::
 
