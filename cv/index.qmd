@@ -30,11 +30,12 @@ body-classes: cv-page
 ::: {.cv-item}
 <div class="cv-item-header">
   <div class="cv-item-title"><strong>University of British Columbia – Faculty of Science</strong> · <span class="cv-item-role">Master of Data Science (MDS)</span></div>
-  <div class="cv-item-meta">Aug 2026 – Expected Jun 2027 · Vancouver, BC</div>
+  <div class="cv-item-meta">Expected June 2027 · Vancouver, BC</div>
 </div>
 
-- **Quantitative & Statistical Modeling Coursework:** Statistical Inference & Computation I (`DSCI 552`), Supervised Learning I (`DSCI 571`), Regression I (`DSCI 561`), Feature & Model Selection (`DSCI 573`), Descriptive Statistics & Probability (`DSCI 551`) and Data Visualization I (`DSCI 531`).
-- **Computing & Data Engineering Coursework:** Algorithms & Data Structures (`DSCI 512`), Databases & Data Retrieval (`DSCI 513`), Data Science Workflows & Reproducibility (`DSCI 522`), Data Wrangling (`DSCI 523`), Programming for Data Science (`DSCI 511`) and Computing Platforms for Data Science (`DSCI 521`).
+- **Statistical Modeling & Inference:** Statistical Inference & Computation, Regression and Descriptive Statistics & Probability.
+- **Machine Learning & Visualization:** Supervised Learning, Feature & Model Selection and Data Visualization.
+- **Data Engineering & Reproducible Systems:** Algorithms & Data Structures, Databases & Data Retrieval, Data Science Workflows & Reproducibility and Data Wrangling.
 :::
 
 ::: {.cv-item}
@@ -43,15 +44,16 @@ body-classes: cv-page
   <div class="cv-item-meta">May 2024 · Philadelphia, PA</div>
 </div>
 
-- **Econometrics & Quantitative Coursework:** Introduction to Econometrics, Statistical Business Analytics, Intermediate Microeconomic Analysis, Intermediate Macroeconomic Analysis, Financial Management and Operations Management.
-- **Policy, Governance & Writing Coursework:** Economic Writing Seminar, Energy, Ecology & the Economy, Global Business Policies, Business, Society & Ethics and Leadership & Organizational Management.
+- **Econometrics & Economic Theory:** Introduction to Econometrics, Statistical Business Analytics, Intermediate Microeconomic Analysis and Intermediate Macroeconomic Analysis.
+- **Finance, Operations & Strategy:** Financial Management, Operations Management and Global Business Policies.
+- **Policy, Governance & Research Writing:** Economic Writing Seminar, Energy, Ecology & the Economy and Business, Society & Ethics.
 :::
 
 ## Professional Experience {#professional-experience}
 
 ::: {.cv-item}
 <div class="cv-item-header">
-  <div class="cv-item-title"><strong>Kenvue</strong> <span class="cv-item-note">(Contract Consultant)</span> · <span class="cv-item-role">Portfolio &amp; Programs Analyst</span></div>
+  <div class="cv-item-title"><strong>Kenvue</strong> · <span class="cv-item-role">Portfolio &amp; Programs Analyst</span></div>
   <div class="cv-item-meta">Oct 2025 – Present · Lititz, PA</div>
 </div>
 
@@ -62,14 +64,14 @@ body-classes: cv-page
 
 ::: {.cv-item}
 <div class="cv-item-header">
-  <div class="cv-item-title"><strong>Janney Montgomery Scott</strong> <span class="cv-item-note">(One-Year Contract · Internal Progression)</span></div>
+  <div class="cv-item-title"><strong>Janney Montgomery Scott</strong></div>
   <div class="cv-item-meta">Sep 2024 – Sep 2025 · Philadelphia, PA</div>
 </div>
 
 <div class="cv-subitem">
 <div class="cv-subitem-header">
-  <span class="cv-item-role">Operations Trade Support Associate</span> <span class="cv-item-note">(1st-Line Trade Controls &amp; Regulatory Reporting — Wealth / Taxable Securities)</span>
-  <span class="cv-item-meta">Feb 2025 – Sep 2025</span>
+  <div class="cv-item-role">Operations Trade Support Associate</div>
+  <div class="cv-item-meta">Feb 2025 – Sep 2025</div>
 </div>
 
 - Diagnosed and resolved **5–15 critical and emergency trade execution breaks daily** utilizing the Bloomberg Terminal, performing root-cause analysis on settlement discrepancies to determine resolution pathways and mitigate market exposure under tight deadlines.
@@ -79,8 +81,8 @@ body-classes: cv-page
 
 <div class="cv-subitem">
 <div class="cv-subitem-header">
-  <span class="cv-item-role">Data Entry Associate</span> <span class="cv-item-note">(Client Onboarding Controls &amp; Legal Documentation Governance)</span>
-  <span class="cv-item-meta">Sep 2024 – Jan 2025</span>
+  <div class="cv-item-role">Data Entry Associate</div>
+  <div class="cv-item-meta">Sep 2024 – Jan 2025</div>
 </div>
 
 - Resolved cross-branch client onboarding and documentation discrepancies to open **up to 20 client accounts per day** ahead of end-of-day operational cutoffs, earning mid-contract progression into Operations Trade Support.
@@ -119,7 +121,7 @@ body-classes: cv-page
 
 ::: {.cv-item}
 <div class="cv-item-header">
-  <div class="cv-item-title"><strong>Senior Economics Capstone</strong> · <span class="cv-item-note">Expected-Utility Human Capital Modeling &amp; Earnings Hypothesis Testing</span></div>
+  <div class="cv-item-title"><strong>Senior Economics Capstone</strong></div>
   <div class="cv-item-meta">Jan 2024 – May 2024</div>
 </div>
 
@@ -129,7 +131,7 @@ body-classes: cv-page
 
 ::: {.cv-item}
 <div class="cv-item-header">
-  <div class="cv-item-title"><strong>Economics Independent Study</strong> · <span class="cv-item-note">Longitudinal Microdata Engineering &amp; Heckman Sample-Selection Econometrics</span></div>
+  <div class="cv-item-title"><strong>Economics Independent Study</strong></div>
   <div class="cv-item-meta">Jan 2024 – May 2024</div>
 </div>
 
@@ -139,7 +141,7 @@ body-classes: cv-page
 
 ::: {.cv-item}
 <div class="cv-item-header">
-  <div class="cv-item-title"><strong>Energy, Ecology &amp; the Economy Study</strong> · <span class="cv-item-note">Environmental-Economic Cost-Benefit Analysis — Great Barrier Reef Restoration</span></div>
+  <div class="cv-item-title"><strong>Energy, Ecology &amp; the Economy Study</strong></div>
   <div class="cv-item-meta">Jan 2024 – May 2024</div>
 </div>
 

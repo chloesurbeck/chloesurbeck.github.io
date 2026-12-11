@@ -1267,14 +1267,6 @@ body.cv-page section.level2:first-of-type h2 {
   color: var(--ink);
 }
 
-.cv-item-note {
-  font-size: 0.9rem;
-  font-weight: 500;
-  font-style: italic;
-  color: var(--ink);
-  opacity: 0.8;
-}
-
 .cv-item-meta {
   font-size: 0.88rem;
   font-weight: 600;
