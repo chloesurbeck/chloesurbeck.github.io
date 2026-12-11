@@ -499,7 +499,6 @@ body.home-about main.content {
   width: 100%;
   max-width: 265px;
   height: auto;
-  mix-blend-mode: multiply;
 }
 
 @media (max-width: 767.98px) {
